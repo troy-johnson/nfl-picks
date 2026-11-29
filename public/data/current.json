@@ -77,7 +77,7 @@
         "submittedPick": "LA",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -138,7 +138,7 @@
         "submittedPick": "DET",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -205,7 +205,7 @@
         "submittedPick": "DAL",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -275,7 +275,7 @@
         "submittedPick": "BUF",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -344,7 +344,7 @@
         "submittedPick": "DEN",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -391,21 +391,21 @@
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
         "gameId": "2026_12_ATL_MIN",
-        "status": "unavailable",
-        "submittedPick": null,
+        "status": "matched",
+        "submittedPick": "MIN",
         "recommendedPick": "MIN",
-        "submittedAt": null
+        "submittedAt": "2026-11-25T19:32:03.244000Z"
       },
       "result": {
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
-        "awayScore": null,
-        "homeScore": null,
+        "status": "in_progress",
+        "detail": "1:17 - 4th",
+        "awayScore": 14,
+        "homeScore": 28,
         "winner": null,
-        "submittedPick": null,
+        "submittedPick": "MIN",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -458,21 +458,21 @@
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
         "gameId": "2026_12_BAL_HOU",
-        "status": "unavailable",
-        "submittedPick": null,
+        "status": "matched",
+        "submittedPick": "HOU",
         "recommendedPick": "HOU",
-        "submittedAt": null
+        "submittedAt": "2026-11-25T19:35:15.375000Z"
       },
       "result": {
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
-        "awayScore": null,
-        "homeScore": null,
+        "status": "in_progress",
+        "detail": "1:02 - 4th",
+        "awayScore": 23,
+        "homeScore": 23,
         "winner": null,
-        "submittedPick": null,
+        "submittedPick": "HOU",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -528,21 +528,21 @@
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
         "gameId": "2026_12_NO_CIN",
-        "status": "unavailable",
-        "submittedPick": null,
+        "status": "matched",
+        "submittedPick": "CIN",
         "recommendedPick": "CIN",
-        "submittedAt": null
+        "submittedAt": "2026-11-25T19:31:48.731000Z"
       },
       "result": {
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
-        "awayScore": null,
-        "homeScore": null,
+        "status": "in_progress",
+        "detail": "0:58 - 4th",
+        "awayScore": 3,
+        "homeScore": 19,
         "winner": null,
-        "submittedPick": null,
+        "submittedPick": "CIN",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -597,21 +597,21 @@
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
         "gameId": "2026_12_NYG_IND",
-        "status": "unavailable",
-        "submittedPick": null,
+        "status": "matched",
+        "submittedPick": "NYG",
         "recommendedPick": "NYG",
-        "submittedAt": null
+        "submittedAt": "2026-11-25T19:35:10.829000Z"
       },
       "result": {
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
-        "awayScore": null,
-        "homeScore": null,
+        "status": "in_progress",
+        "detail": "2:24 - 4th",
+        "awayScore": 34,
+        "homeScore": 30,
         "winner": null,
-        "submittedPick": null,
+        "submittedPick": "NYG",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -664,21 +664,21 @@
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
         "gameId": "2026_12_NYJ_MIA",
-        "status": "unavailable",
-        "submittedPick": null,
+        "status": "matched",
+        "submittedPick": "NYJ",
         "recommendedPick": "NYJ",
-        "submittedAt": null
+        "submittedAt": "2026-11-25T19:35:13.172000Z"
       },
       "result": {
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
-        "awayScore": null,
-        "homeScore": null,
+        "status": "in_progress",
+        "detail": "7:03 - 4th",
+        "awayScore": 20,
+        "homeScore": 6,
         "winner": null,
-        "submittedPick": null,
+        "submittedPick": "NYJ",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -731,21 +731,21 @@
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
         "gameId": "2026_12_TEN_JAX",
-        "status": "unavailable",
-        "submittedPick": null,
+        "status": "matched",
+        "submittedPick": "JAX",
         "recommendedPick": "JAX",
-        "submittedAt": null
+        "submittedAt": "2026-11-25T19:32:12.645000Z"
       },
       "result": {
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
-        "awayScore": null,
-        "homeScore": null,
+        "status": "in_progress",
+        "detail": "1:58 - 4th",
+        "awayScore": 20,
+        "homeScore": 37,
         "winner": null,
-        "submittedPick": null,
+        "submittedPick": "JAX",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -806,7 +806,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -875,7 +875,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -942,7 +942,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -1012,7 +1012,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     },
     {
@@ -1079,13 +1079,13 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-11-29T13:43:51.220644Z"
+        "checkedAt": "2026-11-29T20:58:49.773771Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-11-29T13:43:51.220644Z",
+    "checkedAt": "2026-11-29T20:58:49.773771Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
@@ -1104,16 +1104,16 @@
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-11-29T13:43:51.220644Z",
+      "checkedAt": "2026-11-29T20:58:49.773771Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
-        "matched": 4,
+        "matched": 10,
         "different": 1,
         "missing": 0,
-        "unavailable": 11
+        "unavailable": 5
       }
     }
   },
-  "resultsUpdatedAt": "2026-11-29T13:43:51.220644Z"
+  "resultsUpdatedAt": "2026-11-29T20:58:49.773771Z"
 }
