@@ -77,7 +77,7 @@
         "submittedPick": "CIN",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -138,7 +138,7 @@
         "submittedPick": "ATL",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -199,7 +199,7 @@
         "submittedPick": "GB",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -260,7 +260,7 @@
         "submittedPick": "CHI",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -327,7 +327,7 @@
         "submittedPick": "TB",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -394,7 +394,7 @@
         "submittedPick": "NYG",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -464,7 +464,7 @@
         "submittedPick": "TEN",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -531,7 +531,7 @@
         "submittedPick": "DEN",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -598,7 +598,7 @@
         "submittedPick": "PHI",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -665,7 +665,7 @@
         "submittedPick": "BUF",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -726,7 +726,7 @@
         "submittedPick": "MIN",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -796,7 +796,7 @@
         "submittedPick": "HOU",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     },
     {
@@ -863,32 +863,32 @@
         "submittedPick": "SEA",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-08T05:46:58.330276Z"
+        "checkedAt": "2026-12-08T18:59:46.288560Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-12-08T05:46:58.330276Z",
+    "checkedAt": "2026-12-08T18:59:46.288560Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
     "entries": 9,
     "rank": 7,
-    "points": 1120,
+    "points": 1130,
     "leaderPoints": 1230,
-    "correctPicksBehind": 11.0,
+    "correctPicksBehind": 10.0,
     "pointsPerPick": 10,
     "dropLowestWeek": true,
     "tiebreakers": true,
     "droppedWeeks": [
-      3
+      13
     ],
     "remainingGames": 92,
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-12-08T05:46:58.330276Z",
+      "checkedAt": "2026-12-08T18:59:46.288560Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
@@ -899,5 +899,5 @@
       }
     }
   },
-  "resultsUpdatedAt": "2026-12-08T05:46:58.330276Z"
+  "resultsUpdatedAt": "2026-12-08T18:59:46.288560Z"
 }
