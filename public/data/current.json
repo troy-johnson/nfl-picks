@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "generatedAt": "2026-12-16T21:26:06.065256Z",
+  "generatedAt": "2026-12-16T21:50:39.712858Z",
   "firstGame": "2026-12-17",
   "model": {
     "trainingSeasons": [
@@ -40,13 +40,13 @@
       "winProbability": 0.842,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
       "crowdHomeShare": 0.0321,
-      "crowdEntries": 318132,
+      "crowdEntries": 319726,
       "contrarianValue": 0.1257,
       "poolPick": "SF",
       "poolPickReason": "accuracy: higher win probability",
@@ -66,7 +66,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -90,14 +90,14 @@
       "winProbability": 0.8286,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.0418,
-      "crowdEntries": 312883,
-      "contrarianValue": 0.1252,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.0417,
+      "crowdEntries": 314471,
+      "contrarianValue": 0.1253,
       "poolPick": "SEA",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -116,7 +116,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -140,14 +140,14 @@
       "winProbability": 0.586,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.6551,
-      "crowdEntries": 309448,
-      "contrarianValue": -0.072,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.6552,
+      "crowdEntries": 311025,
+      "contrarianValue": -0.0721,
       "poolPick": "BUF",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -166,7 +166,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -190,14 +190,14 @@
       "winProbability": 0.6888,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.9199,
-      "crowdEntries": 306703,
-      "contrarianValue": -0.2309,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.9201,
+      "crowdEntries": 308266,
+      "contrarianValue": -0.2311,
       "poolPick": "WAS",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -216,7 +216,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -228,7 +228,7 @@
       "stadium": "Acrisure Stadium",
       "roof": "outdoors",
       "statisticalHomeProbability": 0.6362,
-      "marketHomeProbability": 0.565,
+      "marketHomeProbability": 0.5642,
       "spreadLine": 2.5,
       "homeQb": "Mason Rudolph",
       "awayQb": "Jacoby Brissett",
@@ -236,18 +236,18 @@
       "news": [],
       "flags": [],
       "pick": "PIT",
-      "homeWinProbability": 0.5686,
-      "winProbability": 0.5686,
+      "homeWinProbability": 0.5678,
+      "winProbability": 0.5678,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.8311,
-      "crowdEntries": 306960,
-      "contrarianValue": -0.2661,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.8313,
+      "crowdEntries": 308522,
+      "contrarianValue": -0.2671,
       "poolPick": "PIT",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -266,7 +266,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -278,7 +278,7 @@
       "stadium": "Bank of America Stadium",
       "roof": "outdoors",
       "statisticalHomeProbability": 0.4029,
-      "marketHomeProbability": 0.363,
+      "marketHomeProbability": 0.3637,
       "spreadLine": -3.5,
       "homeQb": "Bryce Young",
       "awayQb": "Joe Burrow",
@@ -286,18 +286,18 @@
       "news": [],
       "flags": [],
       "pick": "CIN",
-      "homeWinProbability": 0.365,
-      "winProbability": 0.635,
+      "homeWinProbability": 0.3656,
+      "winProbability": 0.6344,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
       "crowdHomeShare": 0.1377,
-      "crowdEntries": 306277,
-      "contrarianValue": 0.2253,
+      "crowdEntries": 307843,
+      "contrarianValue": 0.226,
       "poolPick": "CIN",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -316,7 +316,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -328,7 +328,7 @@
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
       "statisticalHomeProbability": 0.39,
-      "marketHomeProbability": 0.5862,
+      "marketHomeProbability": 0.5863,
       "spreadLine": 3.0,
       "homeQb": "J.J. McCarthy",
       "awayQb": "Shedeur Sanders",
@@ -340,14 +340,14 @@
       "winProbability": 0.5764,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.4913,
-      "crowdEntries": 306814,
-      "contrarianValue": 0.0949,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.4911,
+      "crowdEntries": 308374,
+      "contrarianValue": 0.0952,
       "poolPick": "NYG",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -366,7 +366,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -378,7 +378,7 @@
       "stadium": "Nissan Stadium",
       "roof": "outdoors",
       "statisticalHomeProbability": 0.567,
-      "marketHomeProbability": 0.4956,
+      "marketHomeProbability": 0.4962,
       "spreadLine": -1.5,
       "homeQb": "Cam Ward",
       "awayQb": "Anthony Richardson",
@@ -386,18 +386,18 @@
       "news": [],
       "flags": [],
       "pick": "IND",
-      "homeWinProbability": 0.4992,
-      "winProbability": 0.5008,
+      "homeWinProbability": 0.4997,
+      "winProbability": 0.5003,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 6,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.3678,
-      "crowdEntries": 307466,
-      "contrarianValue": 0.1278,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.3676,
+      "crowdEntries": 309020,
+      "contrarianValue": 0.1286,
       "poolPick": "IND",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -416,7 +416,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -440,14 +440,14 @@
       "winProbability": 0.5774,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.2022,
-      "crowdEntries": 305826,
-      "contrarianValue": 0.3835,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.2021,
+      "crowdEntries": 307400,
+      "contrarianValue": 0.3836,
       "poolPick": "HOU",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -466,7 +466,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -490,13 +490,13 @@
       "winProbability": 0.8622,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
       "crowdHomeShare": 0.9802,
-      "crowdEntries": 309665,
+      "crowdEntries": 311239,
       "contrarianValue": -0.1133,
       "poolPick": "GB",
       "poolPickReason": "accuracy: higher win probability",
@@ -516,7 +516,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -536,17 +536,17 @@
       "news": [],
       "flags": [],
       "pick": "TB",
-      "homeWinProbability": 0.722,
-      "winProbability": 0.722,
+      "homeWinProbability": 0.7221,
+      "winProbability": 0.7221,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
       "crowdHomeShare": 0.9354,
-      "crowdEntries": 306977,
+      "crowdEntries": 308539,
       "contrarianValue": -0.2104,
       "poolPick": "TB",
       "poolPickReason": "accuracy: higher win probability",
@@ -566,7 +566,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -590,14 +590,14 @@
       "winProbability": 0.6572,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.4615,
-      "crowdEntries": 304650,
-      "contrarianValue": -0.1277,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.4609,
+      "crowdEntries": 306217,
+      "contrarianValue": -0.1271,
       "poolPick": "NYJ",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -616,7 +616,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -628,7 +628,7 @@
       "stadium": "SoFi Stadium",
       "roof": "dome",
       "statisticalHomeProbability": 0.5888,
-      "marketHomeProbability": 0.6259,
+      "marketHomeProbability": 0.6261,
       "spreadLine": 3.0,
       "homeQb": "Matthew Stafford",
       "awayQb": "Dak Prescott",
@@ -636,18 +636,18 @@
       "news": [],
       "flags": [],
       "pick": "LA",
-      "homeWinProbability": 0.6241,
-      "winProbability": 0.6241,
+      "homeWinProbability": 0.6243,
+      "winProbability": 0.6243,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.8599,
-      "crowdEntries": 305302,
-      "contrarianValue": -0.234,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.86,
+      "crowdEntries": 306873,
+      "contrarianValue": -0.2339,
       "poolPick": "LA",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -666,7 +666,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -690,14 +690,14 @@
       "winProbability": 0.7255,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.0613,
-      "crowdEntries": 305663,
-      "contrarianValue": 0.2095,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.0612,
+      "crowdEntries": 307243,
+      "contrarianValue": 0.2096,
       "poolPick": "DEN",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -716,7 +716,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -740,14 +740,14 @@
       "winProbability": 0.6361,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
-      "crowdHomeShare": 0.455,
-      "crowdEntries": 304261,
-      "contrarianValue": 0.1952,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
+      "crowdHomeShare": 0.4554,
+      "crowdEntries": 305837,
+      "contrarianValue": 0.1948,
       "poolPick": "MIN",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -766,7 +766,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     },
     {
@@ -790,13 +790,13 @@
       "winProbability": 0.815,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-16T21:26:06.065256Z",
-      "marketUpdatedAt": "2026-12-16T21:22:50Z",
+      "marketCapturedAt": "2026-12-16T21:50:39.712858Z",
+      "marketUpdatedAt": "2026-12-16T21:48:50Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 3.3,
-      "generatedAt": "2026-12-16T21:26:06.065256Z",
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-16T21:50:39.712858Z",
       "crowdHomeShare": 0.9195,
-      "crowdEntries": 304625,
+      "crowdEntries": 306197,
       "contrarianValue": -0.0965,
       "poolPick": "KC",
       "poolPickReason": "accuracy: higher win probability",
@@ -816,13 +816,13 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-16T21:26:06.994678Z"
+        "checkedAt": "2026-12-16T21:50:40.590976Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-12-16T21:26:06.994678Z",
+    "checkedAt": "2026-12-16T21:50:40.590976Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
@@ -841,7 +841,7 @@
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-12-16T21:26:06.994678Z",
+      "checkedAt": "2026-12-16T21:50:40.590976Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
@@ -852,5 +852,5 @@
       }
     }
   },
-  "resultsUpdatedAt": "2026-12-16T21:26:06.994678Z"
+  "resultsUpdatedAt": "2026-12-16T21:50:40.590976Z"
 }
