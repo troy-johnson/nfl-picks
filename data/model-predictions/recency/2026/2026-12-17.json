@@ -1,0 +1,168 @@
+{
+  "provider": "The Odds API",
+  "season": 2026,
+  "gameDay": "2026-12-17",
+  "captureWindowOpensAt": "2026-12-17T22:15:00Z",
+  "captureWindowClosesAt": "2026-12-18T00:30:00Z",
+  "capturedAt": "2026-12-17T22:30:25.111021Z",
+  "firstKickoffAt": "2026-12-18T01:15:00Z",
+  "market": "h2h",
+  "region": "us",
+  "games": [
+    {
+      "gameId": "2026_15_SF_LAC",
+      "kickoffAt": "2026-12-18T01:15:00Z",
+      "homeTeam": "LAC",
+      "awayTeam": "SF",
+      "oddsEventId": "790af233087803c297861901ffa271d7",
+      "marketHomeProbability": 0.1881994629019359,
+      "published": null,
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-17T22:30:18Z",
+          "homeMoneyline": 431,
+          "awayMoneyline": -575,
+          "homeProbability": 0.18105009052504525
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-17T22:29:31Z",
+          "homeMoneyline": 395,
+          "awayMoneyline": -510,
+          "homeProbability": 0.19460839049290157
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-17T22:30:04Z",
+          "homeMoneyline": 430,
+          "awayMoneyline": -590,
+          "homeProbability": 0.18077023840712603
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-17T22:29:50Z",
+          "homeMoneyline": 400,
+          "awayMoneyline": -525,
+          "homeProbability": 0.19230769230769232
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-17T22:29:50Z",
+          "homeMoneyline": 400,
+          "awayMoneyline": -525,
+          "homeProbability": 0.19230769230769232
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-17T22:29:32Z",
+          "homeMoneyline": 460,
+          "awayMoneyline": -670,
+          "homeProbability": 0.17027863777089783
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-17T22:29:57Z",
+          "homeMoneyline": 399,
+          "awayMoneyline": -531,
+          "homeProbability": 0.1923375875196986
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-17T22:29:39Z",
+          "homeMoneyline": 400,
+          "awayMoneyline": -525,
+          "homeProbability": 0.19230769230769232
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-17T22:28:50Z",
+          "homeMoneyline": 385,
+          "awayMoneyline": -510,
+          "homeProbability": 0.19782714447867683
+        }
+      ],
+      "week": 15,
+      "baseline": {
+        "probability": 0.1626630781784388,
+        "marketWeight": 0.9500000000000001,
+        "validationSeason": 2025,
+        "trainingSeasons": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "features": {
+          "diff_off_epa": -0.27579828830824327,
+          "diff_off_success": -0.140482366785043,
+          "diff_pass_epa": -0.35130989914401606,
+          "diff_rush_epa": -0.17538539315066012,
+          "diff_def_epa_allowed": 0.1182310997333472,
+          "diff_def_success_allowed": 0.02713441918673254,
+          "diff_def_pass_epa_allowed": 0.18649747087904237,
+          "diff_def_rush_epa_allowed": 0.07327099434564738,
+          "rest_diff": 0.0,
+          "neutral_site": 0.0
+        },
+        "blendedProbability": 0.18692264366576106
+      },
+      "candidate": {
+        "probability": 0.19344228181807788,
+        "marketWeight": 0.9500000000000001,
+        "validationSeason": 2025,
+        "trainingSeasons": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "features": {
+          "diff_off_epa": -0.23487081314978658,
+          "diff_off_success": -0.1176522927685636,
+          "diff_pass_epa": -0.32916657687258943,
+          "diff_rush_epa": -0.09333657463590574,
+          "diff_def_epa_allowed": 0.0745942127854819,
+          "diff_def_success_allowed": 0.009222697266543511,
+          "diff_def_pass_epa_allowed": 0.1409492898769272,
+          "diff_def_rush_epa_allowed": 0.017586699039828894,
+          "rest_diff": 0.0,
+          "neutral_site": 0.0
+        },
+        "blendedProbability": 0.188461603847743
+      }
+    }
+  ],
+  "candidate": "baseline_core_exp4",
+  "frozenAt": "2026-10-10T23:28:24.039673-06:00",
+  "specHash": "86086fbf3f7695f68bee48a76bcb7bf1a2e2a7c5b30d4e3a5db9673ff7ecfb24",
+  "sourceHashes": {
+    "forward-pbp-2021.csv.gz": "628abda01bd851d379bb29e57c94b550754b96da5ce047aa5e5e83ffd956dc17",
+    "forward-pbp-2022.csv.gz": "d440da9e436a59455b0b09591dc8a40c45f35080c6e2a6ebf0739a3f752b280d",
+    "forward-pbp-2023.csv.gz": "de4dad9bcc3530d33bdd98b42d4fe28688eafa7788c01aa61cbe63cfe746e819",
+    "forward-pbp-2024.csv.gz": "2d6117e819056c81b94edd1b44650e9b0a7b49b8c159cebe4688489ef92f6224",
+    "forward-pbp-2025.csv.gz": "ed82f544391a286eb602961ca0adaba5a810ba50df896e67fd8720af445506c3",
+    "forward-pbp-2026.csv.gz": "f73f5c951a71e3fc366307be3d69ca1d2fb89b3ee2efeb4a597e38bfe65f842b"
+  },
+  "predictionSourceHashes": {
+    "recency_experiments.py": "7fd8b4d74e9939fa749cd01978b5ca0a0ce4e1b68da1fec75e4344a740cc33fd",
+    "predict.py": "c269ee027b076c0d1db8c197dbf0de0fc7b98e829fbdc7d2ac97ce3940530dd8",
+    "experiments.py": "b302b5df165535d13f1883f5ea284efbd741b2db1771432ac7d1cd413733c50c",
+    "recency_forward.py": "2a9a94de7a9e4e48090fd51550081af1eae89d19d314e013baf2adb089cc4a93"
+  },
+  "scheduleHash": "727c1b1b6d2fbcf4f4814afa213558fd282235daf2e50d4ff5b43f63ed4ab7ec",
+  "savedAt": "2026-12-17T22:30:25.123319+00:00"
+}
