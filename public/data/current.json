@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "generatedAt": "2026-12-19T21:06:05.674375Z",
+  "generatedAt": "2026-12-20T22:34:48.590195Z",
   "firstGame": "2026-12-17",
   "model": {
     "trainingSeasons": [
@@ -66,7 +66,7 @@
         "submittedPick": "SF",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -133,7 +133,7 @@
         "submittedPick": "SEA",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -200,7 +200,7 @@
         "submittedPick": "BUF",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -267,7 +267,7 @@
         "submittedPick": "WAS",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -334,7 +334,7 @@
         "submittedPick": "PIT",
         "pickResult": "tie",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -401,7 +401,7 @@
         "submittedPick": "CIN",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -468,7 +468,7 @@
         "submittedPick": "NYG",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -535,7 +535,7 @@
         "submittedPick": "IND",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -604,7 +604,7 @@
         "submittedPick": "JAX",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -671,7 +671,7 @@
         "submittedPick": "GB",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -738,7 +738,7 @@
         "submittedPick": "TB",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -798,14 +798,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "10:49 - 2nd",
-        "awayScore": 10,
+        "detail": "Halftime",
+        "awayScore": 17,
         "homeScore": 0,
         "winner": null,
         "submittedPick": "ARI",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -859,14 +859,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "15:00 - 2nd",
-        "awayScore": 0,
-        "homeScore": 0,
+        "detail": "0:33 - 2nd",
+        "awayScore": 6,
+        "homeScore": 7,
         "winner": null,
         "submittedPick": "LA",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -920,14 +920,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "14:56 - 2nd",
-        "awayScore": 9,
-        "homeScore": 3,
+        "detail": "3:46 - 2nd",
+        "awayScore": 16,
+        "homeScore": 13,
         "winner": null,
         "submittedPick": "DEN",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -938,38 +938,40 @@
       "gametime": "20:20",
       "stadium": "U.S. Bank Stadium",
       "roof": "dome",
-      "statisticalHomeProbability": 0.3664,
-      "marketHomeProbability": 0.6512,
-      "spreadLine": 4.5,
-      "homeQb": "Kirk Cousins",
+      "statisticalHomeProbability": 0.3668,
+      "marketHomeProbability": 0.6337,
+      "spreadLine": 3.5,
+      "homeQb": "Carson Wentz",
       "awayQb": "Jared Goff",
       "weather": null,
       "news": [
         {
-          "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVdSMjRHOG95N2FmQ3BvTjVjM2o0MnJrRnZ6MHRla0lRNGk4MTcxdEMwZzJMNWp3N19mcDN2SWZudEdlZ2xueURYRXBvaW13cEJNV1RITzdsQmU5dlJWRUxMdFlQVVB4bFV6bEl1LTZxcDRqX0xUWGZ0YnhPSGFNNEhMYVZxamIzb2lPcHFtRFVseWhRYVFtWEh4bXJ5RjBWcUpWRTc1alFUWm1sQy1GTTlzcW5LTWtn?oc=5"
+          "title": "NFL Week 15 injuries to monitor for Sunday's games - NFL.com",
+          "source": "NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yOVdtaFY1bmxrcDFnMkpYTl82bGMyYW9BSlVlZGJzTHBLcHZRUy1EY1EwUTFTZGl3OER6blktT3dBUFJ6eTl5cFE4c0U4NTJJZy1nUzF1eXZXT0l6MGpmTlJlUXd3V1poLWRZSHBkeW1LSGpWMi01MXVSRjA?oc=5"
         },
         {
-          "title": "Deep dive: How Detroit Lions\u2019 injury situation stacks up against other 9 NFC contenders - Detroit Football Network",
-          "source": "Detroit Football Network",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zTXM1SjNBSEtvclVwTUsxZ2RVa0R1dWx4TXBoMjJjLXZncWJPN2ZLbWZXQ3Z4Y0ptTS13VXNPOEdQUlhWWGZrZ3lNb2lCSTZ2bmc0QzdjbkpuWUhvNEk4UUJ2dzlmY2tCWUdzUlZfMUVjWm5RLTJr?oc=5"
+          "title": "Jack Campbell's neck injury shook the Lions. His spirit still lifts them | Opinion - USA Today",
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2RpeW5SLUZfVUpyaFBsSEdfb1Z2M1FqT1BYZkVzZjk2dG84Z0dQOGllWVlYNTgzRmllU2F0aFFDVTY5SDZOWEdva3lwMmtOWl9WRGtwT3VJcjhtWThmWnFuSUU3UUt6LW5tRjZUUm9pQnpfb19JQUhxNXZEMFRLb1BVTXBaallLbkItSVphNzBHcnNjWkRxbDhNY1lIZ1YtVlZ5eFFydk5JSDh3cHR0amJDc2JsSS1KTEZGSkItYw?oc=5"
         }
       ],
-      "flags": [],
+      "flags": [
+        "Home QB changed: Kirk Cousins \u2192 Carson Wentz"
+      ],
       "pick": "MIN",
-      "homeWinProbability": 0.637,
-      "winProbability": 0.637,
+      "homeWinProbability": 0.6204,
+      "winProbability": 0.6204,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-19T21:06:05.674375Z",
-      "marketUpdatedAt": "2026-12-19T21:04:08Z",
+      "marketCapturedAt": "2026-12-20T22:34:48.590195Z",
+      "marketUpdatedAt": "2026-12-20T22:32:46Z",
       "marketBookCount": 9,
       "marketAgeMinutes": 2.0,
-      "generatedAt": "2026-12-19T21:06:05.674375Z",
-      "crowdHomeShare": 0.4766,
-      "crowdEntries": 533330,
-      "contrarianValue": 0.1746,
+      "generatedAt": "2026-12-20T22:34:48.590195Z",
+      "crowdHomeShare": 0.4807,
+      "crowdEntries": 565473,
+      "contrarianValue": 0.153,
       "poolPick": "MIN",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -988,7 +990,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     },
     {
@@ -999,46 +1001,46 @@
       "gametime": "20:15",
       "stadium": "GEHA Field at Arrowhead Stadium",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.6621,
-      "marketHomeProbability": 0.8304,
+      "statisticalHomeProbability": 0.6598,
+      "marketHomeProbability": 0.8279,
       "spreadLine": 10.5,
       "homeQb": "Patrick Mahomes",
       "awayQb": "Tommy DeVito",
       "weather": {
-        "summary": "56\u00b0F \u00b7 wind 22 mph",
-        "temperatureF": 55.7,
+        "summary": "56\u00b0F \u00b7 wind 20 mph",
+        "temperatureF": 55.5,
         "precipitationPct": 0,
-        "windMph": 21.8,
-        "gustMph": 44.7
+        "windMph": 20.2,
+        "gustMph": 40.0
       },
       "news": [
         {
-          "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF - ESPN",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1tZkJfNFNyRlBIUXI3eGVrUXV3aXh3ajlGNHRFMXRlUFlhbGxaMVJMTk5mdU05d1RpbjN1OXFoREppbTFadHlPNmpqRmF5V0E5MHdtYlZCTHVwM1RfT0w4TTNxY0lBRmhNTTJUWV9ET21QUk5LU1k1QjNab2FSUWVBNmFabVF3VUZwYlNJTzRUNW1GT0E?oc=5"
+          "title": "Patriots downgrade RB TreVeyon Henderson to out for Monday night - NBC Sports",
+          "source": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0ZNUXItWTlQY1A1SDBKWUUxa2xOM3lXbHI2Mk9HOXVqaDZMMVdTeHdHcUFhN1hYTF9YNi1Zd0VtbFZ4SjJ4S3dsNWNmMl8zNXlJT0ZHQS1LbTdaYkJ3NFV3dGNFZUtIQVFXV1VtV0xHSkI1X1gwTzltNzNzV2J2VFBsdEdyUVhyQ1FSdUV1QlpFd1llNGhreUx4alpRQ05KaXloajNYeUlwaEszRjd3NHo2M1MtV3pobWlxOHNXQWU4bXdX?oc=5"
         },
         {
-          "title": "Mike Vrabel Left to Pray For Patriots QB's Health Ahead of Chiefs Clash Amid Drake Maye Injury Update - Yahoo Sports",
+          "title": "Patriots\u2019 Drake Maye spotted with no boot getting on plane for Chiefs game - Yahoo Sports",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHpQZnp6ZDJDVDk2X0wwTHJueDB5WHNUejlMNDJtdV9Kc1BvbHdMMVJZUzZpQjNSSnl6Z2Q0WDZaazc4cjVGeEU5VEQ5ZUQ2NG5NREp2MFhjUzNaZ29GbXIwWjZqblV6dVdxRng1ZGN0X1pEaEVCNV94SEV3T0xab1RfSDl5VnNMY2M4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMnhiN1hoemhCdExZdk1adjQ2eGlDRjZHeUpqeE5HcFppZTExekJnRHB3djdTSmFFaDZRQ2dwTFFILTQ1NldKLVZlT2E2RWxub3BueXNuRWFzV0RYSGVkM1JhSF84VnBZVnBJQm5EZlQ5RmxEUTNDTHdQdWNYWVF0Y29kU3g4c1RzYzlF?oc=5"
         }
       ],
       "flags": [
         "Weather: high wind may materially affect the game"
       ],
       "pick": "KC",
-      "homeWinProbability": 0.822,
-      "winProbability": 0.822,
+      "homeWinProbability": 0.8195,
+      "winProbability": 0.8195,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-19T21:06:05.674375Z",
-      "marketUpdatedAt": "2026-12-19T21:04:08Z",
+      "marketCapturedAt": "2026-12-20T22:34:48.590195Z",
+      "marketUpdatedAt": "2026-12-20T22:32:46Z",
       "marketBookCount": 9,
       "marketAgeMinutes": 2.0,
-      "generatedAt": "2026-12-19T21:06:05.674375Z",
-      "crowdHomeShare": 0.9229,
-      "crowdEntries": 533191,
-      "contrarianValue": -0.0925,
+      "generatedAt": "2026-12-20T22:34:48.590195Z",
+      "crowdHomeShare": 0.9232,
+      "crowdEntries": 564211,
+      "contrarianValue": -0.0953,
       "poolPick": "KC",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -1057,13 +1059,13 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-20T21:57:59.379804Z"
+        "checkedAt": "2026-12-20T22:34:49.945295Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-12-20T21:57:59.379804Z",
+    "checkedAt": "2026-12-20T22:34:49.945295Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
@@ -1078,11 +1080,11 @@
     "droppedWeeks": [
       13
     ],
-    "remainingGames": 63,
+    "remainingGames": 50,
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-12-20T21:57:59.379804Z",
+      "checkedAt": "2026-12-20T22:34:49.945295Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
@@ -1093,5 +1095,5 @@
       }
     }
   },
-  "resultsUpdatedAt": "2026-12-20T21:57:59.379804Z"
+  "resultsUpdatedAt": "2026-12-20T22:34:49.945295Z"
 }
