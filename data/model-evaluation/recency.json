@@ -2,118 +2,118 @@
   "candidate": "baseline_core_exp4",
   "frozenAt": "2026-10-10T23:28:24.039673-06:00",
   "specHash": "86086fbf3f7695f68bee48a76bcb7bf1a2e2a7c5b30d4e3a5db9673ff7ecfb24",
-  "games": 60,
+  "games": 61,
   "minimumCompletedGames": 250,
-  "status": "insufficient games: 60 of 250",
+  "status": "insufficient games: 61 of 250",
   "metrics": {
     "baseline": {
-      "games": 60,
-      "accuracy": 0.6166666666666667,
-      "brier": 0.21592138505322153,
-      "logLoss": 0.6189231918741721
+      "games": 61,
+      "accuracy": 0.6229508196721312,
+      "brier": 0.2149794672213314,
+      "logLoss": 0.6170986128187833
     },
     "candidate": {
-      "games": 60,
-      "accuracy": 0.6166666666666667,
-      "brier": 0.22312019338229477,
-      "logLoss": 0.6357073401521007
+      "games": 61,
+      "accuracy": 0.6229508196721312,
+      "brier": 0.22235375842127483,
+      "logLoss": 0.6342147738684927
     },
     "baselineBlend": {
-      "games": 60,
-      "accuracy": 0.6833333333333333,
-      "brier": 0.21983647128754658,
-      "logLoss": 0.6328766060278838
+      "games": 61,
+      "accuracy": 0.6885245901639344,
+      "brier": 0.21758333581201927,
+      "logLoss": 0.6280481025025912
     },
     "candidateBlend": {
-      "games": 60,
-      "accuracy": 0.6833333333333333,
-      "brier": 0.22019685468424788,
-      "logLoss": 0.6343262120847825
+      "games": 61,
+      "accuracy": 0.6885245901639344,
+      "brier": 0.2179481295622036,
+      "logLoss": 0.6294991254120135
     },
     "market": {
-      "games": 60,
-      "accuracy": 0.6833333333333333,
-      "brier": 0.2205969104791569,
-      "logLoss": 0.635162236408579
+      "games": 61,
+      "accuracy": 0.6885245901639344,
+      "brier": 0.2182768716393296,
+      "logLoss": 0.6301624431596804
     }
   },
   "comparisons": {
     "candidate_vs_baseline": {
-      "games": 60,
-      "weekBlocks": 9,
+      "games": 61,
+      "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": 0.007198808329073164,
+        "difference": 0.007374291199943343,
         "ci95": [
-          -0.00349474058642907,
-          0.014823462536425636
+          -0.0035870109283220324,
+          0.014672236188958424
         ]
       },
       "logLoss": {
-        "difference": 0.01678414827792878,
+        "difference": 0.01711616104970957,
         "ci95": [
-          -0.006970749538731045,
-          0.032525126748032984
+          -0.0071291169448408215,
+          0.0322839336515315
         ]
       },
       "status": "no confirmed improvement"
     },
     "candidate_vs_market": {
-      "games": 60,
-      "weekBlocks": 9,
+      "games": 61,
+      "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": 0.002523282903137802,
+        "difference": 0.004076886781945125,
         "ci95": [
-          -0.025118869515701036,
-          0.018729479542765694
+          -0.02206782152353952,
+          0.020737180944270347
         ]
       },
       "logLoss": {
-        "difference": 0.000545103743522012,
+        "difference": 0.004052330708812659,
         "ci95": [
-          -0.05549168102902661,
-          0.036741188421294625
+          -0.04920082396014512,
+          0.04143659665745624
         ]
       },
       "status": "no confirmed improvement"
     },
     "candidateBlend_vs_baselineBlend": {
-      "games": 60,
-      "weekBlocks": 9,
+      "games": 61,
+      "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": 0.00036038339670130005,
+        "difference": 0.00036479375018431774,
         "ci95": [
-          -0.0005562598814624015,
-          0.0012869152036922454
+          -0.0005066727632951814,
+          0.0012757304820922924
         ]
       },
       "logLoss": {
-        "difference": 0.00144960605689867,
+        "difference": 0.0014510229094223898,
         "ci95": [
-          -0.0009761084520164253,
-          0.003264829377843551
+          -0.0008860289258491165,
+          0.003252957334851818
         ]
       },
       "status": "no confirmed improvement"
     },
     "candidateBlend_vs_market": {
-      "games": 60,
-      "weekBlocks": 9,
+      "games": 61,
+      "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": -0.00040005579490906226,
+        "difference": -0.0003287420771260706,
         "ci95": [
-          -0.0014147133974280462,
-          0.0
+          -0.0012815511961198761,
+          0.0001253993965032835
         ]
       },
       "logLoss": {
-        "difference": -0.0008360243237965012,
+        "difference": -0.0006633177476666634,
         "ci95": [
-          -0.002976072471157743,
-          0.0
+          -0.0026586788584276612,
+          0.00031287344581044257
         ]
       },
       "status": "no confirmed improvement"
@@ -179,7 +179,8 @@
     "2026_12_GB_LA",
     "2026_12_KC_BUF",
     "2026_15_SF_LAC",
-    "2026_15_DET_MIN"
+    "2026_15_DET_MIN",
+    "2026_16_HOU_PHI"
   ],
-  "generatedAt": "2026-12-24T19:33:29.212261+00:00"
+  "generatedAt": "2026-12-25T19:01:56.405574+00:00"
 }

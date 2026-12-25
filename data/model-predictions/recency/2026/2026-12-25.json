@@ -1,0 +1,304 @@
+{
+  "provider": "The Odds API",
+  "season": 2026,
+  "gameDay": "2026-12-25",
+  "captureWindowOpensAt": "2026-12-25T18:30:00Z",
+  "captureWindowClosesAt": "2026-12-25T20:45:00Z",
+  "capturedAt": "2026-12-25T19:01:55.108768Z",
+  "firstKickoffAt": "2026-12-25T21:30:00Z",
+  "market": "h2h",
+  "region": "us",
+  "games": [
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "kickoffAt": "2026-12-25T21:30:00Z",
+      "homeTeam": "DEN",
+      "awayTeam": "BUF",
+      "oddsEventId": "126f27c71e8130ef87de0d137e833d9b",
+      "marketHomeProbability": 0.39506215024281865,
+      "published": null,
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T19:01:49Z",
+          "homeMoneyline": 142,
+          "awayMoneyline": -169,
+          "homeProbability": 0.39676686627924124
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T19:01:22Z",
+          "homeMoneyline": 138,
+          "awayMoneyline": -164,
+          "homeProbability": 0.4034723071280108
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T19:00:41Z",
+          "homeMoneyline": 140,
+          "awayMoneyline": -175,
+          "homeProbability": 0.3956834532374101
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T19:01:40Z",
+          "homeMoneyline": 142,
+          "awayMoneyline": -169,
+          "homeProbability": 0.39676686627924124
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T19:01:46Z",
+          "homeMoneyline": 146,
+          "awayMoneyline": -170,
+          "homeProbability": 0.3923278116826504
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T19:01:40Z",
+          "homeMoneyline": 147,
+          "awayMoneyline": -167,
+          "homeProbability": 0.39294176514738993
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T19:01:22Z",
+          "homeMoneyline": 147,
+          "awayMoneyline": -167,
+          "homeProbability": 0.39294176514738993
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T19:00:27Z",
+          "homeMoneyline": 145,
+          "awayMoneyline": -180,
+          "homeProbability": 0.38834951456310685
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T18:59:48Z",
+          "homeMoneyline": 143,
+          "awayMoneyline": -168,
+          "homeProbability": 0.3963090027209275
+        }
+      ],
+      "week": 16,
+      "baseline": {
+        "probability": 0.42559157925585006,
+        "marketWeight": 0.9500000000000001,
+        "validationSeason": 2025,
+        "trainingSeasons": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "features": {
+          "diff_off_epa": -0.04264549294711084,
+          "diff_off_success": -0.029839487494050965,
+          "diff_pass_epa": 0.009433638687611254,
+          "diff_rush_epa": -0.07520449498523252,
+          "diff_def_epa_allowed": 0.07345002494823424,
+          "diff_def_success_allowed": -0.04327100592468691,
+          "diff_def_pass_epa_allowed": 0.1660984687434729,
+          "diff_def_rush_epa_allowed": -0.0449191239838628,
+          "rest_diff": -1.0,
+          "neutral_site": 0.0
+        },
+        "blendedProbability": 0.3965886216934702
+      },
+      "candidate": {
+        "probability": 0.4374536427994302,
+        "marketWeight": 0.9500000000000001,
+        "validationSeason": 2025,
+        "trainingSeasons": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "features": {
+          "diff_off_epa": -0.10042020641647385,
+          "diff_off_success": -0.048203494107062095,
+          "diff_pass_epa": -0.1035101045368044,
+          "diff_rush_epa": -0.10458792117934923,
+          "diff_def_epa_allowed": -0.053748537062209945,
+          "diff_def_success_allowed": -0.07243549849681935,
+          "diff_def_pass_epa_allowed": -0.02208418744196434,
+          "diff_def_rush_epa_allowed": -0.06729502427112063,
+          "rest_diff": -1.0,
+          "neutral_site": 0.0
+        },
+        "blendedProbability": 0.3971817248706492
+      }
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "kickoffAt": "2026-12-26T01:15:00Z",
+      "homeTeam": "SEA",
+      "awayTeam": "LA",
+      "oddsEventId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "marketHomeProbability": 0.6364749745308349,
+      "published": null,
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T19:01:49Z",
+          "homeMoneyline": -197,
+          "awayMoneyline": 165,
+          "homeProbability": 0.6373847750442585
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T19:01:22Z",
+          "homeMoneyline": -205,
+          "awayMoneyline": 172,
+          "homeProbability": 0.6464178066311151
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T19:00:41Z",
+          "homeMoneyline": -200,
+          "awayMoneyline": 165,
+          "homeProbability": 0.6385542168674698
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T19:01:46Z",
+          "homeMoneyline": -190,
+          "awayMoneyline": 163,
+          "homeProbability": 0.6327719387109029
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T19:01:40Z",
+          "homeMoneyline": -197,
+          "awayMoneyline": 165,
+          "homeProbability": 0.6373847750442585
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T19:01:40Z",
+          "homeMoneyline": -190,
+          "awayMoneyline": 165,
+          "homeProbability": 0.6345305608065531
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T19:01:22Z",
+          "homeMoneyline": -190,
+          "awayMoneyline": 165,
+          "homeProbability": 0.6345305608065531
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T19:00:27Z",
+          "homeMoneyline": -195,
+          "awayMoneyline": 160,
+          "homeProbability": 0.6321695760598504
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T18:59:48Z",
+          "homeMoneyline": -190,
+          "awayMoneyline": 165,
+          "homeProbability": 0.6345305608065531
+        }
+      ],
+      "week": 16,
+      "baseline": {
+        "probability": 0.4767064637203781,
+        "marketWeight": 0.9500000000000001,
+        "validationSeason": 2025,
+        "trainingSeasons": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "features": {
+          "diff_off_epa": 0.03162333541742643,
+          "diff_off_success": -0.013382979149219376,
+          "diff_pass_epa": 0.19886364440623952,
+          "diff_rush_epa": -0.09756515663204798,
+          "diff_def_epa_allowed": 0.036291301453987956,
+          "diff_def_success_allowed": -0.003835973255307379,
+          "diff_def_pass_epa_allowed": 0.059435408782238,
+          "diff_def_rush_epa_allowed": 0.05997957337366528,
+          "rest_diff": 1.0,
+          "neutral_site": 0.0
+        },
+        "blendedProbability": 0.6284865489903121
+      },
+      "candidate": {
+        "probability": 0.5287220905833847,
+        "marketWeight": 0.9500000000000001,
+        "validationSeason": 2025,
+        "trainingSeasons": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "features": {
+          "diff_off_epa": 0.023633322168700663,
+          "diff_off_success": -0.01608668678920827,
+          "diff_pass_epa": 0.1667506328602982,
+          "diff_rush_epa": -0.09034566910606254,
+          "diff_def_epa_allowed": -0.048704929740968655,
+          "diff_def_success_allowed": -0.03954957924837199,
+          "diff_def_pass_epa_allowed": -0.02958298234905023,
+          "diff_def_rush_epa_allowed": -0.04319022451086594,
+          "rest_diff": 1.0,
+          "neutral_site": 0.0
+        },
+        "blendedProbability": 0.6310873303334624
+      }
+    }
+  ],
+  "candidate": "baseline_core_exp4",
+  "frozenAt": "2026-10-10T23:28:24.039673-06:00",
+  "specHash": "86086fbf3f7695f68bee48a76bcb7bf1a2e2a7c5b30d4e3a5db9673ff7ecfb24",
+  "sourceHashes": {
+    "forward-pbp-2021.csv.gz": "628abda01bd851d379bb29e57c94b550754b96da5ce047aa5e5e83ffd956dc17",
+    "forward-pbp-2022.csv.gz": "d440da9e436a59455b0b09591dc8a40c45f35080c6e2a6ebf0739a3f752b280d",
+    "forward-pbp-2023.csv.gz": "de4dad9bcc3530d33bdd98b42d4fe28688eafa7788c01aa61cbe63cfe746e819",
+    "forward-pbp-2024.csv.gz": "2d6117e819056c81b94edd1b44650e9b0a7b49b8c159cebe4688489ef92f6224",
+    "forward-pbp-2025.csv.gz": "ed82f544391a286eb602961ca0adaba5a810ba50df896e67fd8720af445506c3",
+    "forward-pbp-2026.csv.gz": "250fe1ada3202620594853612978815f1cc71b06c6a19df3b24a3e1d42390d27"
+  },
+  "predictionSourceHashes": {
+    "recency_experiments.py": "7fd8b4d74e9939fa749cd01978b5ca0a0ce4e1b68da1fec75e4344a740cc33fd",
+    "predict.py": "c269ee027b076c0d1db8c197dbf0de0fc7b98e829fbdc7d2ac97ce3940530dd8",
+    "experiments.py": "b302b5df165535d13f1883f5ea284efbd741b2db1771432ac7d1cd413733c50c",
+    "recency_forward.py": "2a9a94de7a9e4e48090fd51550081af1eae89d19d314e013baf2adb089cc4a93"
+  },
+  "scheduleHash": "9cdd6f9ef9557f605a94d7e6c87e08ad55791c84f6abf54ef760a852b1c1de61",
+  "savedAt": "2026-12-25T19:01:55.123604+00:00"
+}
