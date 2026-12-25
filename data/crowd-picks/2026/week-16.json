@@ -43,14 +43,14 @@
       "homeTeam": "DEN",
       "espnEventId": "401873142",
       "lockAt": "2026-12-25T21:30:00Z",
-      "entries": 519762,
-      "homeShare": 0.2266902928648112,
-      "awayShare": 0.7733097071351888,
+      "entries": 520300,
+      "homeShare": 0.22664808764174516,
+      "awayShare": 0.7733519123582548,
       "espnSpread": 2.5,
       "espnHomeMoneyline": "142",
       "espnAwayMoneyline": "-169",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -59,14 +59,14 @@
       "homeTeam": "SEA",
       "espnEventId": "401873143",
       "lockAt": "2026-12-26T01:15:00Z",
-      "entries": 518535,
-      "homeShare": 0.8115710607769967,
-      "awayShare": 0.18842893922300327,
+      "entries": 519066,
+      "homeShare": 0.8115808009000782,
+      "awayShare": 0.18841919909992177,
       "espnSpread": -3.5,
-      "espnHomeMoneyline": "-197",
-      "espnAwayMoneyline": "165",
+      "espnHomeMoneyline": "-194",
+      "espnAwayMoneyline": "162",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -75,14 +75,14 @@
       "homeTeam": "IND",
       "espnEventId": "401873145",
       "lockAt": "2026-12-26T21:30:00Z",
-      "entries": 513724,
-      "homeShare": 0.03161425201080736,
-      "awayShare": 0.9683857479891926,
+      "entries": 514230,
+      "homeShare": 0.03161620286642164,
+      "awayShare": 0.9683837971335784,
       "espnSpread": 6.5,
-      "espnHomeMoneyline": "319",
-      "espnAwayMoneyline": "-404",
+      "espnHomeMoneyline": "320",
+      "espnAwayMoneyline": "-405",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -91,14 +91,14 @@
       "homeTeam": "MIN",
       "espnEventId": "401873147",
       "lockAt": "2026-12-27T01:00:00Z",
-      "entries": 513005,
-      "homeShare": 0.9542811473572382,
-      "awayShare": 0.045718852642761765,
+      "entries": 513510,
+      "homeShare": 0.9542696344764464,
+      "awayShare": 0.045730365523553584,
       "espnSpread": -7.5,
       "espnHomeMoneyline": "-328",
       "espnAwayMoneyline": "265",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -107,14 +107,14 @@
       "homeTeam": "NO",
       "espnEventId": "401873148",
       "lockAt": "2026-12-27T18:00:00Z",
-      "entries": 506402,
-      "homeShare": 0.8584642240749444,
-      "awayShare": 0.1415357759250556,
+      "entries": 506895,
+      "homeShare": 0.8584420836662425,
+      "awayShare": 0.14155791633375747,
       "espnSpread": -5.5,
       "espnHomeMoneyline": "-286",
       "espnAwayMoneyline": "234",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -123,14 +123,14 @@
       "homeTeam": "PIT",
       "espnEventId": "401873144",
       "lockAt": "2026-12-27T18:00:00Z",
-      "entries": 508116,
-      "homeShare": 0.23117162222799517,
-      "awayShare": 0.7688283777720049,
+      "entries": 508614,
+      "homeShare": 0.23113402305087946,
+      "awayShare": 0.7688659769491205,
       "espnSpread": 2.5,
       "espnHomeMoneyline": "127",
       "espnAwayMoneyline": "-150",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -139,14 +139,14 @@
       "homeTeam": "BAL",
       "espnEventId": "401873149",
       "lockAt": "2026-12-27T18:00:00Z",
-      "entries": 505874,
-      "homeShare": 0.18920719388622464,
-      "awayShare": 0.8107928061137754,
+      "entries": 506363,
+      "homeShare": 0.18916074041744757,
+      "awayShare": 0.8108392595825524,
       "espnSpread": -2.5,
       "espnHomeMoneyline": "-162",
-      "espnAwayMoneyline": "136",
+      "espnAwayMoneyline": "137",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -155,14 +155,14 @@
       "homeTeam": "MIA",
       "espnEventId": "401873150",
       "lockAt": "2026-12-27T18:00:00Z",
-      "entries": 507286,
-      "homeShare": 0.17006382987111807,
-      "awayShare": 0.8299361701288819,
+      "entries": 507778,
+      "homeShare": 0.1700565995375932,
+      "awayShare": 0.8299434004624068,
       "espnSpread": 4.5,
       "espnHomeMoneyline": "174",
       "espnAwayMoneyline": "-209",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -171,14 +171,14 @@
       "homeTeam": "NYJ",
       "espnEventId": "401873151",
       "lockAt": "2026-12-27T18:00:00Z",
-      "entries": 506323,
-      "homeShare": 0.1417928871491123,
-      "awayShare": 0.8582071128508877,
+      "entries": 506817,
+      "homeShare": 0.14180266249948206,
+      "awayShare": 0.858197337500518,
       "espnSpread": -1.5,
-      "espnHomeMoneyline": "-156",
-      "espnAwayMoneyline": "132",
+      "espnHomeMoneyline": "-152",
+      "espnAwayMoneyline": "128",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -187,14 +187,14 @@
       "homeTeam": "ATL",
       "espnEventId": "401873146",
       "lockAt": "2026-12-27T18:00:00Z",
-      "entries": 508393,
-      "homeShare": 0.28724234991433795,
-      "awayShare": 0.712757650085662,
+      "entries": 508890,
+      "homeShare": 0.28720155632847966,
+      "awayShare": 0.7127984436715203,
       "espnSpread": 2.5,
       "espnHomeMoneyline": "130",
       "espnAwayMoneyline": "-153",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -203,14 +203,14 @@
       "homeTeam": "LV",
       "espnEventId": "401873152",
       "lockAt": "2026-12-27T21:05:00Z",
-      "entries": 505311,
-      "homeShare": 0.8384757109977815,
-      "awayShare": 0.16152428900221844,
+      "entries": 505801,
+      "homeShare": 0.8384206436918867,
+      "awayShare": 0.16157935630811326,
       "espnSpread": -2.5,
       "espnHomeMoneyline": "-153",
       "espnAwayMoneyline": "129",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -219,14 +219,14 @@
       "homeTeam": "KC",
       "espnEventId": "401873153",
       "lockAt": "2026-12-27T21:25:00Z",
-      "entries": 505851,
-      "homeShare": 0.18609037048458935,
-      "awayShare": 0.8139096295154107,
+      "entries": 506341,
+      "homeShare": 0.1860860566298206,
+      "awayShare": 0.8139139433701794,
       "espnSpread": 2.5,
       "espnHomeMoneyline": "149",
       "espnAwayMoneyline": "-177",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -235,14 +235,14 @@
       "homeTeam": "DAL",
       "espnEventId": "401873154",
       "lockAt": "2026-12-28T01:20:00Z",
-      "entries": 504953,
-      "homeShare": 0.12069836202577269,
-      "awayShare": 0.8793016379742273,
+      "entries": 505443,
+      "homeShare": 0.12067631760653526,
+      "awayShare": 0.8793236823934647,
       "espnSpread": 3.5,
       "espnHomeMoneyline": "172",
       "espnAwayMoneyline": "-206",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     },
     {
       "season": 2026,
@@ -251,14 +251,14 @@
       "homeTeam": "DET",
       "espnEventId": "401873155",
       "lockAt": "2026-12-29T01:15:00Z",
-      "entries": 504436,
-      "homeShare": 0.9317574479220357,
-      "awayShare": 0.0682425520779643,
+      "entries": 504923,
+      "homeShare": 0.9317519701023721,
+      "awayShare": 0.06824802989762796,
       "espnSpread": -5.5,
       "espnHomeMoneyline": "-274",
       "espnAwayMoneyline": "225",
       "homeWin": null,
-      "capturedAt": "2026-12-25T19:04:31.599534Z"
+      "capturedAt": "2026-12-25T19:21:06.556913Z"
     }
   ]
 }
