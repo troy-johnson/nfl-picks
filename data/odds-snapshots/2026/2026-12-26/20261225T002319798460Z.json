@@ -1,0 +1,203 @@
+{
+  "formatVersion": 2,
+  "provider": "The Odds API",
+  "season": 2026,
+  "gameDay": "2026-12-26",
+  "capturedAt": "2026-12-25T00:23:19.777623Z",
+  "savedAt": "2026-12-25T00:23:19.798460Z",
+  "firstKickoffAt": "2026-12-26T21:30:00Z",
+  "captureWindowOpensAt": "2026-12-26T18:30:00Z",
+  "captureWindowClosesAt": "2026-12-26T20:45:00Z",
+  "market": "h2h",
+  "region": "us",
+  "games": [
+    {
+      "gameId": "2026_16_CIN_IND",
+      "homeTeam": "IND",
+      "awayTeam": "CIN",
+      "kickoffAt": "2026-12-26T21:30:00Z",
+      "oddsEventId": "ca8982dccb6c3ae01525800317287f02",
+      "marketHomeProbability": 0.2383855964526875,
+      "bookmakers": [
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T00:22:25Z",
+          "homeMoneyline": 310.0,
+          "awayMoneyline": -375.0,
+          "homeProbability": 0.2360248447204969
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T00:22:18Z",
+          "homeMoneyline": 310.0,
+          "awayMoneyline": -390.0,
+          "homeProbability": 0.23456199138343706
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T00:22:41Z",
+          "homeMoneyline": 280.0,
+          "awayMoneyline": -375.0,
+          "homeProbability": 0.25
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T00:22:57Z",
+          "homeMoneyline": 293.0,
+          "awayMoneyline": -365.0,
+          "homeProbability": 0.24480770749427466
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T00:23:16Z",
+          "homeMoneyline": 300.0,
+          "awayMoneyline": -390.0,
+          "homeProbability": 0.23902439024390243
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T00:23:04Z",
+          "homeMoneyline": 314.0,
+          "awayMoneyline": -397.0,
+          "homeProbability": 0.23218006334731708
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T00:23:08Z",
+          "homeMoneyline": 310.0,
+          "awayMoneyline": -390.0,
+          "homeProbability": 0.23456199138343706
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T00:22:19Z",
+          "homeMoneyline": 310.0,
+          "awayMoneyline": -390.0,
+          "homeProbability": 0.23456199138343706
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T00:22:27Z",
+          "homeMoneyline": 298.0,
+          "awayMoneyline": -392.0,
+          "homeProbability": 0.2397473881178855
+        }
+      ],
+      "capturedAt": "2026-12-25T00:23:19.777623Z",
+      "oldestBookUpdate": "2026-12-25T00:22:18Z",
+      "published": {
+        "generatedAt": "2026-12-25T00:23:19.777623Z",
+        "marketCapturedAt": "2026-12-25T00:23:19.777623Z",
+        "pick": "CIN",
+        "poolPick": "CIN",
+        "homeWinProbability": 0.2443,
+        "statisticalHomeProbability": 0.3574,
+        "marketHomeProbability": 0.2384,
+        "marketWeight": 0.95
+      }
+    },
+    {
+      "gameId": "2026_16_WAS_MIN",
+      "homeTeam": "MIN",
+      "awayTeam": "WAS",
+      "kickoffAt": "2026-12-27T01:00:00Z",
+      "oddsEventId": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "marketHomeProbability": 0.7401562619095758,
+      "bookmakers": [
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T00:22:25Z",
+          "homeMoneyline": -325.0,
+          "awayMoneyline": 270.0,
+          "homeProbability": 0.7388632872503841
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T00:22:18Z",
+          "homeMoneyline": -340.0,
+          "awayMoneyline": 274.0,
+          "homeProbability": 0.7429305912596401
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T00:22:41Z",
+          "homeMoneyline": -335.0,
+          "awayMoneyline": 255.0,
+          "homeProbability": 0.7321840849622903
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T00:22:57Z",
+          "homeMoneyline": -340.0,
+          "awayMoneyline": 275.0,
+          "homeProbability": 0.7434402332361516
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T00:23:16Z",
+          "homeMoneyline": -350.0,
+          "awayMoneyline": 275.0,
+          "homeProbability": 0.7446808510638298
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T00:23:04Z",
+          "homeMoneyline": -328.0,
+          "awayMoneyline": 265.0,
+          "homeProbability": 0.7366477971941914
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T00:23:08Z",
+          "homeMoneyline": -335.0,
+          "awayMoneyline": 270.0,
+          "homeProbability": 0.7402209614810391
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T00:22:19Z",
+          "homeMoneyline": -340.0,
+          "awayMoneyline": 274.0,
+          "homeProbability": 0.7429305912596401
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T00:22:27Z",
+          "homeMoneyline": -350.0,
+          "awayMoneyline": 265.0,
+          "homeProbability": 0.7395079594790158
+        }
+      ],
+      "capturedAt": "2026-12-25T00:23:19.777623Z",
+      "oldestBookUpdate": "2026-12-25T00:22:18Z",
+      "published": {
+        "generatedAt": "2026-12-25T00:23:19.777623Z",
+        "marketCapturedAt": "2026-12-25T00:23:19.777623Z",
+        "pick": "MIN",
+        "poolPick": "MIN",
+        "homeWinProbability": 0.7292,
+        "statisticalHomeProbability": 0.522,
+        "marketHomeProbability": 0.7402,
+        "marketWeight": 0.95
+      }
+    }
+  ]
+}

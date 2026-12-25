@@ -1,0 +1,297 @@
+{
+  "formatVersion": 2,
+  "provider": "The Odds API",
+  "season": 2026,
+  "gameDay": "2026-12-25",
+  "capturedAt": "2026-12-25T00:23:19.777623Z",
+  "savedAt": "2026-12-25T00:23:19.798460Z",
+  "firstKickoffAt": "2026-12-25T18:00:00Z",
+  "captureWindowOpensAt": "2026-12-25T15:00:00Z",
+  "captureWindowClosesAt": "2026-12-25T17:15:00Z",
+  "market": "h2h",
+  "region": "us",
+  "games": [
+    {
+      "gameId": "2026_16_GB_CHI",
+      "homeTeam": "CHI",
+      "awayTeam": "GB",
+      "kickoffAt": "2026-12-25T18:00:00Z",
+      "oddsEventId": "2828c07018dfafbe96aba205809cc7ac",
+      "marketHomeProbability": 0.6216772895408651,
+      "bookmakers": [
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T00:22:25Z",
+          "homeMoneyline": -190.0,
+          "awayMoneyline": 155.0,
+          "homeProbability": 0.6255648805681084
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T00:22:18Z",
+          "homeMoneyline": -185.0,
+          "awayMoneyline": 161.0,
+          "homeProbability": 0.6288337565930846
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T00:22:41Z",
+          "homeMoneyline": -177.0,
+          "awayMoneyline": 143.0,
+          "homeProbability": 0.6082646264371879
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T00:22:57Z",
+          "homeMoneyline": -185.0,
+          "awayMoneyline": 159.0,
+          "homeProbability": 0.6270365765883662
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T00:23:16Z",
+          "homeMoneyline": -190.0,
+          "awayMoneyline": 165.0,
+          "homeProbability": 0.6345305608065531
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T00:23:04Z",
+          "homeMoneyline": -173.0,
+          "awayMoneyline": 146.0,
+          "homeProbability": 0.6092072489908099
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T00:23:08Z",
+          "homeMoneyline": -178.0,
+          "awayMoneyline": 150.0,
+          "homeProbability": 0.6154910096818811
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T00:22:19Z",
+          "homeMoneyline": -185.0,
+          "awayMoneyline": 161.0,
+          "homeProbability": 0.6288337565930846
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T00:22:27Z",
+          "homeMoneyline": -184.0,
+          "awayMoneyline": 149.0,
+          "homeProbability": 0.6173331896087096
+        }
+      ],
+      "capturedAt": "2026-12-25T00:23:19.777623Z",
+      "oldestBookUpdate": "2026-12-25T00:22:18Z",
+      "published": {
+        "generatedAt": "2026-12-25T00:23:19.777623Z",
+        "marketCapturedAt": "2026-12-25T00:23:19.777623Z",
+        "pick": "CHI",
+        "poolPick": "CHI",
+        "homeWinProbability": 0.6166,
+        "statisticalHomeProbability": 0.5196,
+        "marketHomeProbability": 0.6217,
+        "marketWeight": 0.95
+      }
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "homeTeam": "DEN",
+      "awayTeam": "BUF",
+      "kickoffAt": "2026-12-25T21:30:00Z",
+      "oddsEventId": "126f27c71e8130ef87de0d137e833d9b",
+      "marketHomeProbability": 0.38713446544545477,
+      "bookmakers": [
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T00:22:25Z",
+          "homeMoneyline": 150.0,
+          "awayMoneyline": -175.0,
+          "homeProbability": 0.3859649122807018
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T00:22:18Z",
+          "homeMoneyline": 153.0,
+          "awayMoneyline": -174.0,
+          "homeProbability": 0.38363529444708916
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T00:22:41Z",
+          "homeMoneyline": 145.0,
+          "awayMoneyline": -180.0,
+          "homeProbability": 0.38834951456310685
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T00:22:57Z",
+          "homeMoneyline": 150.0,
+          "awayMoneyline": -175.0,
+          "homeProbability": 0.3859649122807018
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T00:23:16Z",
+          "homeMoneyline": 153.0,
+          "awayMoneyline": -178.0,
+          "homeProbability": 0.38168987011560535
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T00:23:04Z",
+          "homeMoneyline": 149.0,
+          "awayMoneyline": -177.0,
+          "homeProbability": 0.3859390021317209
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T00:23:08Z",
+          "homeMoneyline": 142.0,
+          "awayMoneyline": -168.0,
+          "homeProbability": 0.3972960151802657
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T00:22:19Z",
+          "homeMoneyline": 153.0,
+          "awayMoneyline": -174.0,
+          "homeProbability": 0.38363529444708916
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T00:22:27Z",
+          "homeMoneyline": 143.0,
+          "awayMoneyline": -177.0,
+          "homeProbability": 0.39173537356281196
+        }
+      ],
+      "capturedAt": "2026-12-25T00:23:19.777623Z",
+      "oldestBookUpdate": "2026-12-25T00:22:18Z",
+      "published": {
+        "generatedAt": "2026-12-25T00:23:19.777623Z",
+        "marketCapturedAt": "2026-12-25T00:23:19.777623Z",
+        "pick": "BUF",
+        "poolPick": "BUF",
+        "homeWinProbability": 0.3891,
+        "statisticalHomeProbability": 0.4256,
+        "marketHomeProbability": 0.3871,
+        "marketWeight": 0.95
+      }
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "homeTeam": "SEA",
+      "awayTeam": "LA",
+      "kickoffAt": "2026-12-26T01:15:00Z",
+      "oddsEventId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "marketHomeProbability": 0.6373421817001594,
+      "bookmakers": [
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "lastUpdate": "2026-12-25T00:22:25Z",
+          "homeMoneyline": -200.0,
+          "awayMoneyline": 165.0,
+          "homeProbability": 0.6385542168674698
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "lastUpdate": "2026-12-25T00:22:18Z",
+          "homeMoneyline": -190.0,
+          "awayMoneyline": 165.0,
+          "homeProbability": 0.6345305608065531
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "lastUpdate": "2026-12-25T00:22:41Z",
+          "homeMoneyline": -195.0,
+          "awayMoneyline": 160.0,
+          "homeProbability": 0.6321695760598504
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "lastUpdate": "2026-12-25T00:22:57Z",
+          "homeMoneyline": -190.0,
+          "awayMoneyline": 163.0,
+          "homeProbability": 0.6327719387109029
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "lastUpdate": "2026-12-25T00:23:16Z",
+          "homeMoneyline": -190.0,
+          "awayMoneyline": 165.0,
+          "homeProbability": 0.6345305608065531
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "lastUpdate": "2026-12-25T00:23:04Z",
+          "homeMoneyline": -209.0,
+          "awayMoneyline": 174.0,
+          "homeProbability": 0.6495247601116075
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "lastUpdate": "2026-12-25T00:23:08Z",
+          "homeMoneyline": -200.0,
+          "awayMoneyline": 168.0,
+          "homeProbability": 0.6411483253588516
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "lastUpdate": "2026-12-25T00:22:19Z",
+          "homeMoneyline": -190.0,
+          "awayMoneyline": 165.0,
+          "homeProbability": 0.6345305608065531
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "lastUpdate": "2026-12-25T00:22:27Z",
+          "homeMoneyline": -204.0,
+          "awayMoneyline": 163.0,
+          "homeProbability": 0.6383191357730928
+        }
+      ],
+      "capturedAt": "2026-12-25T00:23:19.777623Z",
+      "oldestBookUpdate": "2026-12-25T00:22:18Z",
+      "published": {
+        "generatedAt": "2026-12-25T00:23:19.777623Z",
+        "marketCapturedAt": "2026-12-25T00:23:19.777623Z",
+        "pick": "SEA",
+        "poolPick": "SEA",
+        "homeWinProbability": 0.6293,
+        "statisticalHomeProbability": 0.4767,
+        "marketHomeProbability": 0.6373,
+        "marketWeight": 0.95
+      }
+    }
+  ]
+}
