@@ -86,7 +86,7 @@
         "submittedPick": "HOU",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -153,7 +153,7 @@
         "submittedPick": "CHI",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -213,14 +213,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "3:44 - 4th",
-        "awayScore": 10,
-        "homeScore": 17,
+        "detail": "1:30 - 4th",
+        "awayScore": 17,
+        "homeScore": 20,
         "winner": null,
         "submittedPick": "BUF",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -287,7 +287,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -354,7 +354,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -415,7 +415,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -476,7 +476,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -543,7 +543,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -610,7 +610,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -677,7 +677,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -744,7 +744,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -813,7 +813,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -874,7 +874,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -941,7 +941,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -1008,7 +1008,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     },
     {
@@ -1069,13 +1069,13 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-26T00:16:33.344051Z"
+        "checkedAt": "2026-12-26T00:40:25.598823Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-12-26T00:16:33.344051Z",
+    "checkedAt": "2026-12-26T00:40:25.598823Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
@@ -1094,7 +1094,7 @@
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-12-26T00:16:33.344051Z",
+      "checkedAt": "2026-12-26T00:40:25.598823Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
@@ -1105,5 +1105,5 @@
       }
     }
   },
-  "resultsUpdatedAt": "2026-12-26T00:16:33.344051Z"
+  "resultsUpdatedAt": "2026-12-26T00:40:25.598823Z"
 }
