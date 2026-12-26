@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "generatedAt": "2026-12-25T19:22:54.782240Z",
+  "generatedAt": "2026-12-26T00:16:32.256284Z",
   "firstGame": "2026-12-24",
   "model": {
     "trainingSeasons": [
@@ -86,7 +86,7 @@
         "submittedPick": "HOU",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -153,7 +153,7 @@
         "submittedPick": "CHI",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -213,14 +213,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "End of 1st",
-        "awayScore": 3,
-        "homeScore": 3,
+        "detail": "3:44 - 4th",
+        "awayScore": 10,
+        "homeScore": 17,
         "winner": null,
         "submittedPick": "BUF",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -231,44 +231,44 @@
       "gametime": "20:15",
       "stadium": "Lumen Field",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.4767,
-      "marketHomeProbability": 0.6363,
+      "statisticalHomeProbability": 0.4765,
+      "marketHomeProbability": 0.6484,
       "spreadLine": 3.5,
       "homeQb": "Sam Darnold",
       "awayQb": "Matthew Stafford",
       "weather": {
         "summary": "44\u00b0F \u00b7 wind 6 mph",
-        "temperatureF": 43.6,
-        "precipitationPct": 1,
-        "windMph": 6.0,
-        "gustMph": 14.5
+        "temperatureF": 43.5,
+        "precipitationPct": 0,
+        "windMph": 6.3,
+        "gustMph": 19.0
       },
       "news": [
         {
-          "title": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield - ESPN",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1hCbmhJbmx4UkRhYm5iLVFhNXNrM2M1NFBnZWlEQlRZdUdpdTExOVA0RmVPNk5ibk8ySWVXSGVqeUU4UmtFWU1RaDFLdHpqbHFEUmdoTk10YXcwazNWUVkzYWJYV1VWU0lFMHZlc0tPaTh3ZURCY1haRHFLNDFDdGtieGFKTjlzR2ZwU1ZfaFJ1d21CSWxCbGdR?oc=5"
+          "title": "Seahawks vs. Rams Week 16 Inactives - Seattle Seahawks",
+          "source": "Seattle Seahawks",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Skk2MVpjTS1MTTItdmQyMXo5VGhvS1U2SkpKd1dWOXpnX211TTRzZVl0SGVLNnVKdDFLWTdFOE5xbTZobnY1QWZHa3FKVlFzYnlydmVuVmdKX2UtNEx3VTlZNzMybVNjR2dvekhDNFRqRnRreC03Vnp3?oc=5"
         },
         {
-          "title": "Rams Injury Report, Week 16 at Seahawks: Davante Adams and Omar Speights ruled out; Josh Wallace has no game status designation - Rams",
-          "source": "Rams",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMzdsWEp0MDZGT0ZKSm9wemN3WnBMV3paczZXV2tDTVl2YWdZcmpEeHkybThCV3ZRbUg2TnJHYl9Da1ZKX3RaQm00dERiSkktU2t0cmZDdWdpeThFQWVxeG5DbHF6ck9Dd2dwSGZOdjEzd3BJRlBJTFNvV1dzallweEpKVmg0cVQ3Yjd1TlVmM2hPT0NXeEZfQVhvTlNsak5GcUxmem9heXF3cUVCaDdOV2IzRnpHZC0zTVRpM1FVSU5RWW15QkpXeVNqWmxheFZudER0NnE2NDRwV2ctNmN2Y0xuc1F1RjZWWDlncnNkZU0yVEZTTUFj?oc=5"
+          "title": "Seahawks provide injury update for Zach Charbonnet vs. Rams - The Seattle Times",
+          "source": "The Seattle Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGJ2aTZNYUxNTTR6b0JuWTdXS1c2X0pGdjZubjBIdWc5UjN4cFlHX25LV184VThZblM5WGdpNFJXMTZQb0l2ZlFyUXRKTG12cl9aamIzYjQ3R2ZVa1dFS0RUSXRybWlCOElnNEJKQ3hST3VIQkw5OVdFVC0zQjF0MEJya296MlhVWGlmTlh0c28xSHlhaU5jRHhYSV9SVGh5S1dBTVNhS2w2WEptRjFaUGdB?oc=5"
         }
       ],
       "flags": [],
       "pick": "SEA",
-      "homeWinProbability": 0.6284,
-      "winProbability": 0.6284,
+      "homeWinProbability": 0.6398,
+      "winProbability": 0.6398,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.8116,
-      "crowdEntries": 519101,
-      "contrarianValue": -0.1753,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.8118,
+      "crowdEntries": 526267,
+      "contrarianValue": -0.1634,
       "poolPick": "SEA",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -287,7 +287,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -298,44 +298,44 @@
       "gametime": "16:30",
       "stadium": "Lucas Oil Stadium",
       "roof": null,
-      "statisticalHomeProbability": 0.3565,
-      "marketHomeProbability": 0.2303,
+      "statisticalHomeProbability": 0.3571,
+      "marketHomeProbability": 0.2259,
       "spreadLine": -8.5,
       "homeQb": "Anthony Richardson",
       "awayQb": "Joe Burrow",
       "weather": {
-        "summary": "44\u00b0F \u00b7 wind 8 mph",
-        "temperatureF": 43.8,
+        "summary": "44\u00b0F \u00b7 wind 9 mph",
+        "temperatureF": 44.3,
         "precipitationPct": 1,
-        "windMph": 8.2,
-        "gustMph": 20.4
+        "windMph": 9.3,
+        "gustMph": 22.4
       },
       "news": [
         {
-          "title": "Quick Hits | Zac Taylor's Update For Colts; Santa Orlando's List Of His Own Gifts - Cincinnati Bengals",
+          "title": "Bengals Make Roster Moves Ahead of Week 16 Against Colts | BENGALS ROSTER UPDATE - Cincinnati Bengals",
           "source": "Cincinnati Bengals",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNanQtY3V5VFItTS1sZG9tT3IxSUNXSmgxaHhENVRDdnVna2NxZUNRY1pWVUlWM3pnRW1aVExFMUJ3ZlVyS1c3aHBqcUpxVFU5N29sUW9RMlJEWWNUQkF3QlQ0Vml3akRxQWNremhIWUZZRldtaTNLVmRPc0t1YXlMRGN4NkhLNlVnQ1dyNHFWMEJaUnduQ2xWNGVMeXRwck5JbUFYT29mUDhWSjFjWk1Rbm50QVJSNXZlU09jdmxyOEk5NzZIYUlacFp2c2RkOUdVRlI2aEYxdV9rUlM1cjd5UExiWG1MTVRsNEl6bnlOR3dMVlM0OU92Q09penk1dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmV5enBTWnpIUFpvTmxVVWc2VjlpbElKcFo1VGFxS1lkM0ZMMVRoN1NNSy1CS3UwRWdKWGZlZk9WcFZsOFhudUdNV0tHZ2RkYjFyem82TEt4NnVCZm5Uak1lRTJGSlRZclBJbm9OMWhwcy11bEJGN3h5REpjNURyNXFkeXpYRVFSZ2FQSDRIdVNHUktmQ3lWbUV0TQ?oc=5"
         },
         {
-          "title": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury - ESPN",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPend5XzlDTWVuLUpEREhzdGl0TnljNGd3TzNEMGhGT0RfLUZPZWFMNlN5VC1waXZXZlJ5ZmsxZjlQTng3cFY0eEFMSW1aZjZ5TkRTYloyX2psbXJETkN1bXZiNl9oSGhfdFRLSVkzYVNXR0gwZ3V3QWJQUWoySjlHZ25MMlRIcHlpUkRENmZ6YzJiRDhQS0NqZC1jcXM3VXBa?oc=5"
+          "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence cleared, Bengals 'feel good' about Chase Brown; Joe Mixon to start for Seahawks as Zach Charbonnet ruled out with concussion - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQNXpwcXF3dEk1bFVnTThyUWQ0RE9FbGFSZmhWcUVaa3lwQk1hQzJla1otdlpweVBuVi1NSnNpb0l6eGdTQXllSXVBdXpuQW1RLUFObllmNzZEZEJfR3VlbWJzNFNtUldxWXRRNklFa1hucmNDUUJZVk1VbnRvbmFJbGRTdTAzMTZsajVUU1NXeXJwSGR6M0UzTkRFMThBdU10TFAzc2FBb1dvQVdQWTdPWlBoblJ3QWNUcGNrelFVV3BMV2kySjZnN2RGaGRIZDdZVWtINkFvTjYzV2JvOUN6TllSWWZBT1FodS01QmRKSXUtYkl5UkxMNEIzLTZ3MS00ektad19wQks4U3ZIVVdveUhSNl9SendlS0VTbEF0QWF3UV83NDFVRW5ITGFnaDFSZ2VxSkhkcmphQkI2eU5vYW5Qd3YyMU9JSUdVdW5rRWV6ZkRmM1Y2MVBoRDRUcnlTVF9JTFpkdFRoOVJMMThHeWdpQzhRelVGbUg0?oc=5"
         }
       ],
       "flags": [],
       "pick": "CIN",
-      "homeWinProbability": 0.2366,
-      "winProbability": 0.7634,
+      "homeWinProbability": 0.2324,
+      "winProbability": 0.7676,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.0316,
-      "crowdEntries": 514264,
-      "contrarianValue": 0.1987,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.0317,
+      "crowdEntries": 521233,
+      "contrarianValue": 0.1942,
       "poolPick": "CIN",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -354,7 +354,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -366,37 +366,37 @@
       "stadium": "U.S. Bank Stadium",
       "roof": "dome",
       "statisticalHomeProbability": 0.5222,
-      "marketHomeProbability": 0.7395,
+      "marketHomeProbability": 0.7411,
       "spreadLine": 7.0,
       "homeQb": "Kirk Cousins",
       "awayQb": "Jayden Daniels",
       "weather": null,
       "news": [
         {
-          "title": "Washington Commanders at Minnesota Vikings: Final Injury Reports - Daily Norseman",
-          "source": "Daily Norseman",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb0R6MzJnY0tVeElkbXpiNzBKbk94cVUtaEJYT1dQai1DejFvVDBua01sS3ROWkxzd0JSWTlaMmpZS3VnNTRwRWlZMlRKb3VEMVBzSTY5V0Y2OTVwMkhGU2lSem5TX0IxMWRZVTkxaEUzQy1VZ2xFSTlSOXozc1RUaDE4SnhDYzQtWU1SeVhKcTF4MTFzX3ZFNlpodHhKUlZILUtTYXhWNzJQb2NCZEtPVzlESU5XZXd6QmFlUFU5Vk1tUQ?oc=5"
+          "title": "Commanders vs. Vikings injury report: Washington will play without these three starters - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ09lazYzek4xQmhZT05zazA0eVhFNXB4dkJQamQ3SThwMW5VMVNNQW9MN2ZJbHpveXJIMW5CNnlvRlpJYTUyOGticFpvVzNiUkwzTXR4b2VfQnVoUFRfSHc5Slg5SmlCelBjRWV5WHJUcTJkRHJOZHFkWDFMcWVQRzFKLTJMWjdsSzBkaDlhVTVNZw?oc=5"
         },
         {
-          "title": "Commanders vs. Vikings injury report: Washington will play without these three starters - Hogs Haven",
-          "source": "Hogs Haven",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmp3QlVVTXBucWprRVM1YzlBM2NuLWdIR1BPQjhoZEloRU9scS1UNlFCRG9yUWR6U09xaWFSNUllTFNWUTFlTHprVVRKcmFuUWFsQU11M195M2FGS2s0OVhLNE8zQ3l2Sjh3RVdrMEFnamFNTlN6TnFKZ1k3NTU3UmlaTGszRFUyRmNRLVRzMDFLNmU5XzBhMW1YZ2NVRVJQcHI0RmVtRlluOVJHV3VadW94YlpMdkl4RkhJd2oxbnRtTml5R0hTdFdBbTVTQ3h4d3RVUmxtX2ZvTVJ3NWlYc24zeENHa0U?oc=5"
+          "title": "Commanders vs. Vikings injury report: Washington will play without these three starters - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ09lazYzek4xQmhZT05zazA0eVhFNXB4dkJQamQ3SThwMW5VMVNNQW9MN2ZJbHpveXJIMW5CNnlvRlpJYTUyOGticFpvVzNiUkwzTXR4b2VfQnVoUFRfSHc5Slg5SmlCelBjRWV5WHJUcTJkRHJOZHFkWDFMcWVQRzFKLTJMWjdsSzBkaDlhVTVNZw?oc=5"
         }
       ],
       "flags": [],
       "pick": "MIN",
-      "homeWinProbability": 0.7287,
-      "winProbability": 0.7287,
+      "homeWinProbability": 0.7301,
+      "winProbability": 0.7301,
       "confidence": "high",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.9543,
-      "crowdEntries": 513545,
-      "contrarianValue": -0.2148,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.9541,
+      "crowdEntries": 520477,
+      "contrarianValue": -0.213,
       "poolPick": "MIN",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -415,7 +415,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -426,38 +426,38 @@
       "gametime": "13:00",
       "stadium": "Caesars Superdome",
       "roof": "dome",
-      "statisticalHomeProbability": 0.6048,
-      "marketHomeProbability": 0.7068,
+      "statisticalHomeProbability": 0.6058,
+      "marketHomeProbability": 0.7052,
       "spreadLine": 6.5,
       "homeQb": "Spencer Rattler",
       "awayQb": "Kedon Slovis",
       "weather": null,
       "news": [
         {
-          "title": "Cardinals' Jeremiyah Love: In line to return in Week 16 - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU13TkdiZHlNenVKaVM3REZBNmhoMkZUNndLeXpjZG5rV3JPTThMR1lrVnVzTnVJTWxERW9oUE84aFpvM21UME1pY3lZOTNPclRFT0JZdTBnUWxFNkk3d2lLc09IYy00czlCVFdVSjd4MDlGY19fLUw4Yk1LdnhXRk5qTW9VejIwQzlTLVpLN01WV2RlV0xFXzdoTXBHR3ZoRkhmSA?oc=5"
+          "title": "Saints Thursday Injury Report: 2026 Week 16 vs. Arizona Cardinals - New Orleans Saints | NewOrleansSaints.com",
+          "source": "New Orleans Saints | NewOrleansSaints.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjkwNzFWaV9ORlR2LU5mdG1rQnZENEdxd3JjYVZBb2FIcXpvY282cHdXOXliU0NhcUs2LUNqSW1RSHFERzRDd2diNzJsWm80YlZwQ0lQZ3ZzU000OTEtaDFQd2JKYy00YVlHN0xSQXNHZERodlNXa2tPT3l0dDRzSnk2WnhSOEd0Y2pZZW5Ed1pNamVLa1kxdEZKaG81VGZGRHRXMnp5c3RsU2J6Q1FzcWo1Um85X2Ey?oc=5"
         },
         {
-          "title": "LaFleur: Jeremiyah Love to play on snap count - NBC Sports",
-          "source": "NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFJwQzRaUGJOd3JvN0ZxLWZ3TFpHd1Zub2NrWXBLeTc3dExNLXZPSXFQejF0VUx3X3FibkFra24xbHVqOWprWlREbDg1RWdNUl9CWXpYLUZBMEZybjk4OVlSUGN0M3d6VDRmYXRkZXV0aFZmc0NmMWtOOE1SNDRYcXF0bEZobzc3VUhjMFJEalZyUEdTRDhOY2VqOWRsUlBJU09jQV8wMllibzhiSUdn?oc=5"
+          "title": "Saints injury report: QB Tyler Shough out for 4th straight game - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmhUNy1ZRUJvMDNvbGhINFZia1VrWHprVGJtOFl2Ti1OX3dkNGprVjZtd3ZEY0JROUM0blNSVFM4Ym5QUXZSSFBORkltZUZVTmZqcFRkRmdFZG9oTXpubVRNQnBSX1Q4YUJQYTh5X2VrZWpHZmw5OEZBN3dsR0gwNjNuZVBSYjd6N2c?oc=5"
         }
       ],
       "flags": [],
       "pick": "NO",
-      "homeWinProbability": 0.7017,
-      "winProbability": 0.7017,
+      "homeWinProbability": 0.7002,
+      "winProbability": 0.7002,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.8584,
-      "crowdEntries": 506928,
-      "contrarianValue": -0.1516,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.8582,
+      "crowdEntries": 513842,
+      "contrarianValue": -0.153,
       "poolPick": "NO",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -476,7 +476,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -487,44 +487,44 @@
       "gametime": "13:00",
       "stadium": "Acrisure Stadium",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.4544,
-      "marketHomeProbability": 0.4138,
+      "statisticalHomeProbability": 0.4537,
+      "marketHomeProbability": 0.4136,
       "spreadLine": -3.0,
       "homeQb": "Will Howard",
       "awayQb": "Bryce Young",
       "weather": {
-        "summary": "46\u00b0F \u00b7 wind 4 mph",
-        "temperatureF": 46.0,
+        "summary": "46\u00b0F \u00b7 wind 6 mph",
+        "temperatureF": 45.7,
         "precipitationPct": 1,
-        "windMph": 3.8,
-        "gustMph": 5.8
+        "windMph": 6.0,
+        "gustMph": 8.6
       },
       "news": [
         {
-          "title": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGc4Y2xkakFDUlBQdVgxa2FFVms5Wjl0RnRTQ1BpUVVmcEtkaUhXeW05UjNtYnJ1bUprd1VOVmxDS0V3NW93d2FUM1JvNE1CSE53cmpRTVE3Nm1ILUZ4UnlMZWpuSDFhZGZ1V0FTRkJXUV8tX3hLYXh1T3luQm1pZ1FtM193WmpEdkVzdndOUUdDYUtf?oc=5"
+          "title": "Week 16 Friday Injury Report: Pat Jones out, Jalen Coker questionable - Carolina Panthers",
+          "source": "Carolina Panthers",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEpPN20zRlJtdHdJSi0xaVV0UENDbXdqekNkUGR4dlFzR05HN1VJWE80WWhRbkVOVkZ1Tm9veEFKYWZHbnZwemd2SGVqU3Y0Y0V5OXU4VWVSb0l1UEg5NGFtTUtRZXQ3RVhGTzlwaXdjQnF0RVNmWmpVYVRkYUdSZzZvNHE5bElmUmhiR1ZudWNieG8tWUpKMGt0OE9WQQ?oc=5"
         },
         {
-          "title": "Steelers to start Will Howard at QB vs. Carolina - Steelers.com",
-          "source": "Steelers.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbll2aTgxcDRITVJWYl9RX0pOVmpSSzE4ODBhdHFMQkRhaG1aRnNkeTZqS2ZoaW1DcVlwMFZZWW1mMlZ2VXYyQlV1UHRxUTBxLTctUTg0ZXFSakJySkk4NlEtLXhaY1lyelcxTDhYY1BaVVRlZ2FLRkVQejg0anFSSGNMZw?oc=5"
+          "title": "Three takeaways from Friday, including hope for Jalen Coker and Darren Waller - Carolina Panthers",
+          "source": "Carolina Panthers",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeENldWdINDB3WnV4S2tYRGY4Um9RREwtekF5LXFtOTZkdlYyNU85TXVhZkpJU1NCNG40M1lEbVhyM19vWnhXdXNlalgybVYzaUJSS3dqZ2tfMF9JV190elV0TENvenNnbDNGQ3BENElHcDhaTFNUV0F3dFJHM3prYWhfSkdDaUdxX09rdkducDYtTXcyOVRmS2lxb2J3cjI1SUhMVk05WU5qWWlZdlUzamRpNnNVaFNLbVVfVWZkWEJlSmViLWFJa0Rn?oc=5"
         }
       ],
       "flags": [],
       "pick": "CAR",
-      "homeWinProbability": 0.4158,
-      "winProbability": 0.5842,
+      "homeWinProbability": 0.4156,
+      "winProbability": 0.5844,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.2311,
-      "crowdEntries": 508647,
-      "contrarianValue": 0.1827,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.2301,
+      "crowdEntries": 515530,
+      "contrarianValue": 0.1835,
       "poolPick": "CAR",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -543,7 +543,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -554,44 +554,44 @@
       "gametime": "13:00",
       "stadium": "M&T Bank Stadium",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.3441,
-      "marketHomeProbability": 0.6014,
+      "statisticalHomeProbability": 0.344,
+      "marketHomeProbability": 0.6013,
       "spreadLine": 3.0,
       "homeQb": "Jacoby Brissett",
       "awayQb": "Shedeur Sanders",
       "weather": {
-        "summary": "44\u00b0F \u00b7 wind 7 mph",
-        "temperatureF": 43.8,
-        "precipitationPct": 4,
-        "windMph": 7.3,
-        "gustMph": 18.1
+        "summary": "44\u00b0F \u00b7 wind 6 mph",
+        "temperatureF": 43.5,
+        "precipitationPct": 1,
+        "windMph": 5.6,
+        "gustMph": 17.1
       },
       "news": [
         {
-          "title": "Shedeur Sanders might catch a break with several key Ravens defenders still idle; Browns LB returns: Takeaways - Cleveland.com",
-          "source": "Cleveland.com",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNODdMWUVXNGhCZzd5Yy1pTjBseGZKZW1sd3BCVkpjcmlmb1VpMUpmS1k5b0FuajRuaC1kWVg2SWNHVmtBUk1iU0NtRmozd3hwdzVScWFPcE14UXFUTGRXREhHVGJxcExwaTlyQUhsTThCNGF4ZGhjVWZpTnNVUmJwMEpQVk9wVURjaUNvenk0VDE4VWdSTVVzZlBjSFBXYi1TWGJOY2Y4MVhyWFRQQkw3UV92ajAzaEk2U011SGpzSGtrb2VYT2FKZkNVUER0V3h0bmN3dWVaVDQ1NzBZUjhQbDhZWEUzUmNOZEE?oc=5"
+          "title": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push - CBS Sports",
+          "source": "CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbE5jcndhZXBqbkxmcnlZOF9zNW45bXRVVWYtZEVaOXQ3bVRnaXg3N20zRWZwT3NVd0pNd28xUzY4THVGNXZfbi1VS1FER1RjdzBPbFctd0owREkzVy1pNXJRdGxOSHY0X2hFWlBGbEZaaTQyVjBxRXlXMmlNcFJ0Rkcya2xaRUZhcVZlWWVUZmxZaG1saW1SQV9sc2xsWFJ1blc5bkVPVVZBR3FsM0k3emx3WnNYdURwTUE?oc=5"
         },
         {
-          "title": "Browns see 4 return to practice on Thursday\u2019s injury report; Ravens see positives, a negative - Dawgs By Nature",
-          "source": "Dawgs By Nature",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1RFczVVVXBIWFNXR1hCYnBUY1RVa212TnBxS3ZKNzBMYnhRcWttY0FsVWdTZXM3YlVOc3FVV3doQldWM1FnMlFxTUlmbnViRW9KaGtKdHZvWkhObFVtckhjWmVNMGZwUVVCdTFXUlBGaXFQOHJvNk1uX243d2dVckpIODdHR01OaEJUWTNnV3FtZzFsODQ2X1h4bTdXXzZLbVJmZ1oyRDA0NXFJS3Nwdy1yS3ROVXd5MzZFdXN3eVVNN3NvY19oelo1ZHF6bjJ1dFJR?oc=5"
+          "title": "Browns Could Catch Major Break Against Ravens\u2019 Injury-Riddled Defense - 247Sports",
+          "source": "247Sports",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM3lnTnNjZEF3Nk1VOEFwTmZ6ajh4aDhhdFJwRXFoSkVaYjhfMHdaWkVoTUpHT3dIY2E1MDBWaGVndzFVcUV6aHZJeGctT2lMTHBrYWhETFRjR3QwZmFwNjdrT1VLUTZmemlVMnhJTVBOaVdfTzRUWXRZd2NZTERYME5xOU5MVTh3c1puRkljN0R3RERxU2pGSHFXMHJOV2NJX3M1ckxUV2pPRHJPd2VGTHh2aWd4RjNpa2lhczFPcHg?oc=5"
         }
       ],
       "flags": [],
       "pick": "BAL",
-      "homeWinProbability": 0.5885,
-      "winProbability": 0.5885,
+      "homeWinProbability": 0.5884,
+      "winProbability": 0.5884,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.1892,
-      "crowdEntries": 506398,
-      "contrarianValue": 0.4122,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.1884,
+      "crowdEntries": 513301,
+      "contrarianValue": 0.4129,
       "poolPick": "BAL",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -610,7 +610,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -621,17 +621,17 @@
       "gametime": "13:00",
       "stadium": "Hard Rock Stadium",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.3649,
-      "marketHomeProbability": 0.3395,
+      "statisticalHomeProbability": 0.3652,
+      "marketHomeProbability": 0.3382,
       "spreadLine": -4.5,
       "homeQb": "Kyle McCord",
       "awayQb": "Justin Herbert",
       "weather": {
-        "summary": "75\u00b0F \u00b7 wind 7 mph",
-        "temperatureF": 74.6,
-        "precipitationPct": 13,
-        "windMph": 6.7,
-        "gustMph": 5.6
+        "summary": "78\u00b0F \u00b7 wind 4 mph",
+        "temperatureF": 77.8,
+        "precipitationPct": 16,
+        "windMph": 4.3,
+        "gustMph": 5.7
       },
       "news": [
         {
@@ -647,18 +647,18 @@
       ],
       "flags": [],
       "pick": "LAC",
-      "homeWinProbability": 0.3408,
-      "winProbability": 0.6592,
+      "homeWinProbability": 0.3396,
+      "winProbability": 0.6604,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.1701,
-      "crowdEntries": 507814,
-      "contrarianValue": 0.1694,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.1699,
+      "crowdEntries": 514727,
+      "contrarianValue": 0.1683,
       "poolPick": "LAC",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -677,7 +677,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -688,44 +688,44 @@
       "gametime": "13:00",
       "stadium": "MetLife Stadium",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.5458,
-      "marketHomeProbability": 0.5792,
+      "statisticalHomeProbability": 0.5457,
+      "marketHomeProbability": 0.5801,
       "spreadLine": 3.0,
       "homeQb": "Geno Smith",
       "awayQb": "Tommy DeVito",
       "weather": {
         "summary": "46\u00b0F \u00b7 wind 4 mph",
-        "temperatureF": 45.5,
+        "temperatureF": 46.1,
         "precipitationPct": 0,
-        "windMph": 3.6,
-        "gustMph": 7.2
+        "windMph": 4.1,
+        "gustMph": 8.8
       },
       "news": [
         {
-          "title": "Week 16 Injury Report: Patriots at Jets - New England Patriots",
-          "source": "New England Patriots",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ib2dwcmNhTVoxR2s5cTN1bEdCaFRtaC1RN0FRendfamV2dlR2VUNFRjdVVEtTYlZzMlJRNmJEVjNFcHVzcWl1LUk0VnBVUV9feVdCUVo5THo4S3k1b3V4R0JtcXNTNUlkTW9CeTFIdVN1RTRnWjBZ?oc=5"
+          "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable - NBC Sports",
+          "source": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnJyOWxXQzd3QnhTQmVqcnNCSlFWbUlBT29TTnc3dHJLSmxTVS1NdjJHZ2RwOXdPMVJPRmpiakdReEZZZG1CLXFKRVpEdWxIOHBBR0ZaOEVLR1NXR0RUeE9oT2lUS011dUwwbUZRdmZSSnNMQzN5d2hwejdqdThfR1BqOEI3WWpRYWdibmdIVE1DV29qNElvUzhFU0J4MXNGcGpjVjNZRzZPajFtQ0luNXYtc0JpNS1FNmR3TXVrbmhwdw?oc=5"
         },
         {
-          "title": "What signing Jack Westover means for the Patriots - Pats Pulpit",
-          "source": "Pats Pulpit",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUG10MWYtT3RzRGh0UmNFVGVheGQ3MUlhcDZSVXUxNzg2TTNMSXc4SHFjQjAzZXRQdGxCclZWdlRzaTR5ZDlrMG1ucl9WMUg4VDVPa21pVzVySzBKTVNDUi0yWlNjTjBCSHc1QXdiOEJkZWtqaVpWeVNGS3Z3SEtyZFBOb0lvZFlpemNDNGRhaTlGYmQwX3RlMEVacHk3bWNLMVJ0eXgxd21pTXZfeXJzN0JIQ1o2ME9y?oc=5"
+          "title": "Drake Maye's potential practice return date revealed in latest update - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0drWmhYQVphRUlOSnczWDdjWDFsWVhzSGJ5b25SQWtUSW1xM2taU0pvX3lZY3NqTnVyMkpya3QyX1NiejFkTUdSRWt6eV9fZzBIbllXSDVQQ1hTREhkSHgxOUVpTk9CQWpsck9fa3V0TkFpVk1TYlBwTUVNR3EyeXAzWEtzN2drS0NhZl80ZkpqdGxK?oc=5"
         }
       ],
       "flags": [],
       "pick": "NYJ",
-      "homeWinProbability": 0.5775,
-      "winProbability": 0.5775,
+      "homeWinProbability": 0.5784,
+      "winProbability": 0.5784,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
       "crowdHomeShare": 0.1418,
-      "crowdEntries": 506854,
-      "contrarianValue": 0.4374,
+      "crowdEntries": 513767,
+      "contrarianValue": 0.4383,
       "poolPick": "NYJ",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -744,7 +744,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -755,17 +755,17 @@
       "gametime": "13:00",
       "stadium": "Mercedes-Benz Stadium",
       "roof": null,
-      "statisticalHomeProbability": 0.4175,
-      "marketHomeProbability": 0.4122,
+      "statisticalHomeProbability": 0.4168,
+      "marketHomeProbability": 0.3973,
       "spreadLine": -3.0,
       "homeQb": "Daniel Jones",
       "awayQb": "Baker Mayfield",
       "weather": {
-        "summary": "46\u00b0F \u00b7 wind 7 mph \u00b7 80% precip",
-        "temperatureF": 45.7,
-        "precipitationPct": 80,
-        "windMph": 7.0,
-        "gustMph": 18.6
+        "summary": "42\u00b0F \u00b7 wind 4 mph \u00b7 92% precip",
+        "temperatureF": 42.3,
+        "precipitationPct": 92,
+        "windMph": 4.3,
+        "gustMph": 19.3
       },
       "news": [
         {
@@ -774,27 +774,27 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qTWtnWW42LTItam1lMWl3RE5LbDJHdlFIeE9sTUhaSUo4a1owbEZYUHlyd2RVanhtSjdFZHRIOS1QMm9BM2lpenhTVGRfSEZzMFBSVTZTNS1RXzBZSVBoMGdFUkJGcmRaZmZpQU9zOFphU3BvQzM5Zm9Ka2k?oc=5"
         },
         {
-          "title": "Wednesday\u2019s Injury Report Bad News For Buccaneers - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG5kRnFZcllxWENRS0lkU0hPcHEtYnR6VmpqMWRkb2xBSEp1UXoxcklmRXRtRDJTSGdoaXhLYjJ5S3g1dXRqbmRPb0daMWQ0TmFmbmJhZkN5emZ2MV93SUxNY09weUpDQ0huYUdIaFJuSm5qV25nalVxVElSQmN3Z2xjU2FFSVVYcFdUTEtB?oc=5"
+          "title": "Vita Vea, Tristan Wirfs to I.R. Among Flurry of Bucs Roster Moves - Tampa Bay Buccaneers",
+          "source": "Tampa Bay Buccaneers",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWxKcTUxSENFZmZYN0RKcEd4N3FLT2tBdXhBclRVc3AydEFpN0cxZHIyYWJPVGVxLVB5NUlTUmFqX1N2UUZEV2YzTFd0TXRKbDVFNmFVWmJEWVZ1RjlPUE5EU1ZTQ0V0NzVnQTd6RFBoV3dZNEF6R09DaElVR0RsYV9VZWNZYkxyQ3hmc3RlaFIzaGVuQjlUTGxGdw?oc=5"
         }
       ],
       "flags": [
         "Weather: meaningful precipitation risk"
       ],
       "pick": "TB",
-      "homeWinProbability": 0.4125,
-      "winProbability": 0.5875,
+      "homeWinProbability": 0.3983,
+      "winProbability": 0.6017,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.2872,
-      "crowdEntries": 508923,
-      "contrarianValue": 0.125,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.2824,
+      "crowdEntries": 515820,
+      "contrarianValue": 0.1149,
       "poolPick": "TB",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -813,7 +813,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -825,37 +825,37 @@
       "stadium": "Allegiant Stadium",
       "roof": "dome",
       "statisticalHomeProbability": 0.3411,
-      "marketHomeProbability": 0.5858,
+      "marketHomeProbability": 0.5864,
       "spreadLine": 3.0,
       "homeQb": "Fernando Mendoza",
       "awayQb": "Cam Ward",
       "weather": null,
       "news": [
         {
-          "title": "Quick Hits on the Titans From Thursday of Raiders Week - Tennessee Titans",
-          "source": "Tennessee Titans",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlEwM0dJR0x2R21yOUg4QnBFVXhMR2ppSlhXc2xEQXZ6TndhWWJfVU5fUGVfSjRtNllJMVYtLTBOMFFMdjZxWnF1MHpqd0JaQXVZV3ZWNkRoWUh0WGJXVE5ZVTBjZ0g5RFZvaG0tU3I1blBubzRlVEw3ZUh2bHF3UkdUcXI3bzJHenhiX2FPM1VRellRV3NNU1Z3d1pzUQ?oc=5"
+          "title": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury - ESPN",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0NLQWg4T3R0SjBfMHFYWlFrZWZGUG02NmM1RnJ4Yy1yMWZlbGp3c3h0eWE2cXdDTEdvQWFjbW1jUlo3WTI4T21SM1J0c196ZnQ3c1pTWlNwQTNQc255Ql9RaGZTMlFBSThfNFFrSjJKRHpKMjFkeW1qLWROQXlDS05zSDRBUjlEQUFka3Y5eXF2QWhHSms5VQ?oc=5"
         },
         {
-          "title": "Titans' 1st injury report: Raiders may face Cam Ward without top target Carnell Tate - Just Blog Baby",
-          "source": "Just Blog Baby",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2dHcnlXeXlSRXNwaGdoVFNwWGRTbHZDNWwwR0w1WHF4UFhlaFFvSGU3Smxxd0c0Um8wSXg4S1VtLWt2YXhiTU9UbExmVGdVRTFybDRqYzIzQTFkdl9RUVRYdWtuU2R3VHVoODAtTnlNQVVrcWd0eURwVUpfTTVBeW5HSGRsek8zSVEtQ1h3TkRwcDJqWG1SMWRhaTk3Z3lMTjhxTU5nRHgyMFE?oc=5"
+          "title": "Carnell Tate (ankle) officially out for Week 16 - NBC Sports",
+          "source": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpYVDloLWRWWjJKdGhfcTE1X2JONmVaYWVIUU9GR28yU3FPSERRb1h0dnhmZXJQdDNKRG9NMW1GNnZZQlBBekxMcEgxR3ZQQll1a0Q0QjNtQndEb2Z6MHpEX3N4MGJjbnY5NzdXMnBIclRKZFRMWGtRQVJIUE9tZS1GZDB4bHNuTi1wZHV4SDNINm5leGV3Z0lxcW9UaWJOS1U2bWlZNUNYQzBMeElpMA?oc=5"
         }
       ],
       "flags": [],
       "pick": "LV",
-      "homeWinProbability": 0.5736,
-      "winProbability": 0.5736,
+      "homeWinProbability": 0.5741,
+      "winProbability": 0.5741,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.8384,
-      "crowdEntries": 505833,
-      "contrarianValue": -0.2526,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.8383,
+      "crowdEntries": 512735,
+      "contrarianValue": -0.2519,
       "poolPick": "LV",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -874,7 +874,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -885,44 +885,44 @@
       "gametime": "16:25",
       "stadium": "GEHA Field at Arrowhead Stadium",
       "roof": "outdoors",
-      "statisticalHomeProbability": 0.4437,
-      "marketHomeProbability": 0.3867,
-      "spreadLine": -3.0,
+      "statisticalHomeProbability": 0.444,
+      "marketHomeProbability": 0.4128,
+      "spreadLine": -2.5,
       "homeQb": "Patrick Mahomes",
       "awayQb": "Brock Purdy",
       "weather": {
-        "summary": "46\u00b0F \u00b7 wind 5 mph",
-        "temperatureF": 46.5,
+        "summary": "45\u00b0F \u00b7 wind 3 mph",
+        "temperatureF": 45.2,
         "precipitationPct": 0,
-        "windMph": 4.9,
+        "windMph": 2.7,
         "gustMph": 6.7
       },
       "news": [
         {
-          "title": "Kyle Shanahan shares frank approach to how 49ers will handle Mike Evans injury - NBC Sports Bay Area & California",
-          "source": "NBC Sports Bay Area & California",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0tsUXBwMEJMZkJwcHhLTzE4aUptNndJbmNRU0o3dFR3MXBBUjZkOXNZY25wR25WNW82X2J3b0dKbm9MTEMxUXktREUzMHduYXZXVnV5dHhBVnFzd2RKVjJEZzRCSnU2T2RibmVPNVY0R0l5RTlkUDJ4VkhCMjU4QlBoR1JDdzZnaGkyazFqb21OUTZScWprWG11NDNoUVVCTDFXb3BrR3VvZ9IBsgFBVV95cUxNUXpxNmZMQl9iSUlpWENHZnRaY3BmU013RWpyWFRGTXRjdFh0c2xHN1E2MFJqRmxmcW1kcjFvbEg2VzBsV3FpZThQdFR2TEZ3RTdxeXpPVldoZm5UdG9oMjliaFVGSThOMFNBbVE0MVJYb2Z2blpqTnlpb2VNZjV5Q1lMMGZCNzIyVk1qamhJdkdVb1VyMVZGUzRTRVVLMmozaFp6RDYwSlpZc0xGWndNTWFB?oc=5"
+          "title": "49ers injury report: Evans, Samuel and 2 more starters out vs. Chiefs - The Mercury News",
+          "source": "The Mercury News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkN0dlNwOEVtUFJiX3d6VGFRbUN3YWl6OFJYZHU0ZE1vTHR4d0RvcWRhcXpjU3BER2dCYmNHUy0tOFBUQkxlTFhmODU4OEZybHdYNktLdFFEcWFJajBmdXZCU3pGYXBYNDlhdGl0RVBhR3dUbzJraWRQRjFKSVhMSVBBN2ttUmpwRWIw?oc=5"
         },
         {
-          "title": "Fred Warner, Mike Evans, Deebo Samuel among 49ers who won\u2019t practice on Wednesday - NBC Sports",
-          "source": "NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYW1aX2RUNEN4U3kyd3Vic3A5N2hPaVpGaHowQ1I1Yml1QjhYRGtYbV9TMWhnS3RXcGJJU1pPWmwwbHZtUkpGcGJRM1Z5MEN5clVFUnlmc1lEUWR1WkZULUhiek9mVG11MGVXRjBpRUlSWi1RS2pmYUNGUENwaWYwUXEtdVhkeEpEakF1VW9zOWU0SV8yOFNNVUhEaHhZcHI1WGR1WmxBUzVUYk40SVZlMFB4VmJmTnZka2NfTHY5V1oyZ2VzcU42VWppNXdGRV9XWlRhZTl1QQ?oc=5"
+          "title": "For 49ers WR Mike Evans\u2019 Achilles, rest only goes so far: \u2018He\u2019ll be better ... but he won\u2019t be right\u2019 - San Francisco Chronicle",
+          "source": "San Francisco Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkxQUTZqb3lGYjhwdUhVUW82c3dHLVQ1VUMxMUIzYlpoLURfUlRINGJ4Sk9COUM4ajBMWHlIWHQtOXpWY0RIamlEVnFTV2NIcTZLQXd2THh3YWc2eFAzeVFXUF9MeW9FSnA4RGZndnU0eVkzZG52djdwcUY4R1lhZk1obXFFQVRRZ3J6SGRFY1B5S1JjcFRaZWcwR1JpUzRVMU1OT1hNaw?oc=5"
         }
       ],
       "flags": [],
       "pick": "SF",
-      "homeWinProbability": 0.3896,
-      "winProbability": 0.6104,
+      "homeWinProbability": 0.4144,
+      "winProbability": 0.5856,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.1861,
-      "crowdEntries": 506369,
-      "contrarianValue": 0.2006,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.1866,
+      "crowdEntries": 513291,
+      "contrarianValue": 0.2262,
       "poolPick": "SF",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -941,7 +941,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -952,16 +952,16 @@
       "gametime": "20:20",
       "stadium": "AT&T Stadium",
       "roof": null,
-      "statisticalHomeProbability": 0.5159,
-      "marketHomeProbability": 0.3515,
+      "statisticalHomeProbability": 0.5164,
+      "marketHomeProbability": 0.3514,
       "spreadLine": -3.5,
       "homeQb": "Dak Prescott",
       "awayQb": "Trevor Lawrence",
       "weather": {
         "summary": "53\u00b0F \u00b7 wind 4 mph",
-        "temperatureF": 53.2,
+        "temperatureF": 53.1,
         "precipitationPct": 0,
-        "windMph": 3.8,
+        "windMph": 4.0,
         "gustMph": 4.3
       },
       "news": [
@@ -971,25 +971,25 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWZSb05JQWxkdjlPY2JmREtuSVBIWkl2QkV6YkNwU0pxcWZxT1IxMjgwamY1Y0pENlVkYnpUMmJPdFh3djVJY0hyYUc3T3FqUGNSZnFBSjR1OGg1ZWU2R1ZvVkFXQjRQVUFYb014czczY2JHUU9sX0lzN2k4MkpHUllHekZ2T08zalpzRWJPNVV4Z2N0QktpbmIzb1BZT3l1QmJj?oc=5"
         },
         {
-          "title": "Jaguars\u2019 Bhayshul Tuten Injury Update Drops Before Week 16 - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR3pyUTNiQVcxRFpuWmNDRVAyZWdyVG95ZzhVTHdiOEtDanliUXp0aC0tVnFuRDVDU1JjT1NqMzFCbnpYMXBtRGZBNlJCcWUxNElqcjlhX2hfVmk1ZEFxYi1YU1FDNG1BWkFyNFgxY0x1ZmZ0RFctVHNEWlRUSDVRLU9EQXk3c1d4cXVDd01Eb3F0Zw?oc=5"
+          "title": "Bhayshul Tuten (ankle/foot) limited on Thursday - NBC Sports",
+          "source": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObER4T0wxaGg3Y0xhcFlYUzRzSW54MlpoRU5ncktBRUZPZFE3cFY2Q09NaVRJS2h2dTZnR1poV1dlQW4wVTBuRTFHR19yNzViTmw4Z1JrWlhjNG93UFB0YzkwMVlvWWdqYk5wdHlXMGpqb1daS2ktYkdzYTA5T3Aza2owcU1nMjB3Um1aM1ZQUVhTUmtWa2VDUUZZWHVsbjAyNmRBSVk2V2ZXMFZIMTBTQQ?oc=5"
         }
       ],
       "flags": [],
       "pick": "JAX",
-      "homeWinProbability": 0.3597,
-      "winProbability": 0.6403,
+      "homeWinProbability": 0.3596,
+      "winProbability": 0.6404,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.1207,
-      "crowdEntries": 505472,
-      "contrarianValue": 0.2308,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.1204,
+      "crowdEntries": 512371,
+      "contrarianValue": 0.231,
       "poolPick": "JAX",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -1008,7 +1008,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     },
     {
@@ -1019,7 +1019,7 @@
       "gametime": "20:15",
       "stadium": "Ford Field",
       "roof": "dome",
-      "statisticalHomeProbability": 0.7415,
+      "statisticalHomeProbability": 0.7417,
       "marketHomeProbability": 0.7026,
       "spreadLine": 6.0,
       "homeQb": "Jared Goff",
@@ -1027,9 +1027,9 @@
       "weather": null,
       "news": [
         {
-          "title": "Giants' Offensive Line Getting Healthy as Cornerback Injuries Mount Before Lions Game - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1hhdWVpZTBxdkFSR1FzczV0QTN4VGRwM2MzelQwb2swSFlIRTVmNkhONWpjcjVnV0RMaEhtTFpfMWp4a1FieXZLRDNEWmtJeWNBZGw4NHByem5BZ2Z1M283SFNpZTlBZFhsQ0ZtM0YxeElab291d2oyWUxMMFJFYjFQb0Q2ZzF4MkVwQXJ2Ym0zdnAy?oc=5"
+          "title": "Injury Report: Statuses for Giants vs. Lions - Giants.com",
+          "source": "Giants.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52NXFWci1SZkdaNTlvbmlmMmtwUjZiX0ZYY28tOFdXUDdyZk1HcXcza3RNWEpsQzI1V2NSLXlITlFoRGNwY2RvYmJoeExPdF9vOEdWSnJucnJUakdTb1lhOUNFOFZpRmQ1VU1rcnZaWkMxNloyUmJDVTZB?oc=5"
         },
         {
           "title": "What does Jaxson Dart's return to practice mean for Giants this season? - NFL.com",
@@ -1043,14 +1043,14 @@
       "winProbability": 0.7045,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-25T19:22:54.782240Z",
-      "marketUpdatedAt": "2026-12-25T19:21:00Z",
+      "marketCapturedAt": "2026-12-26T00:16:32.256284Z",
+      "marketUpdatedAt": "2026-12-26T00:14:46Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.9,
-      "generatedAt": "2026-12-25T19:22:54.782240Z",
-      "crowdHomeShare": 0.9318,
-      "crowdEntries": 504956,
-      "contrarianValue": -0.2292,
+      "marketAgeMinutes": 1.8,
+      "generatedAt": "2026-12-26T00:16:32.256284Z",
+      "crowdHomeShare": 0.9315,
+      "crowdEntries": 511832,
+      "contrarianValue": -0.2289,
       "poolPick": "DET",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -1069,13 +1069,13 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-25T22:09:42.485090Z"
+        "checkedAt": "2026-12-26T00:16:33.344051Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-12-25T22:09:42.485090Z",
+    "checkedAt": "2026-12-26T00:16:33.344051Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
@@ -1090,11 +1090,11 @@
     "droppedWeeks": [
       13
     ],
-    "remainingGames": 46,
+    "remainingGames": 45,
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-12-25T22:09:42.485090Z",
+      "checkedAt": "2026-12-26T00:16:33.344051Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
@@ -1105,5 +1105,5 @@
       }
     }
   },
-  "resultsUpdatedAt": "2026-12-25T22:09:42.485090Z"
+  "resultsUpdatedAt": "2026-12-26T00:16:33.344051Z"
 }
