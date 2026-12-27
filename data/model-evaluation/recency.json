@@ -2,118 +2,118 @@
   "candidate": "baseline_core_exp4",
   "frozenAt": "2026-10-10T23:28:24.039673-06:00",
   "specHash": "86086fbf3f7695f68bee48a76bcb7bf1a2e2a7c5b30d4e3a5db9673ff7ecfb24",
-  "games": 63,
+  "games": 64,
   "minimumCompletedGames": 250,
-  "status": "insufficient games: 63 of 250",
+  "status": "insufficient games: 64 of 250",
   "metrics": {
     "baseline": {
-      "games": 63,
-      "accuracy": 0.6190476190476191,
-      "brier": 0.21537637806264662,
-      "logLoss": 0.6180680054093715
+      "games": 64,
+      "accuracy": 0.609375,
+      "brier": 0.21626829549231621,
+      "logLoss": 0.6199434215294413
     },
     "candidate": {
-      "games": 63,
-      "accuracy": 0.6349206349206349,
-      "brier": 0.2218579019238151,
-      "logLoss": 0.6333281789723454
+      "games": 64,
+      "accuracy": 0.625,
+      "brier": 0.22359523406436368,
+      "logLoss": 0.6368796943986441
     },
     "baselineBlend": {
-      "games": 63,
-      "accuracy": 0.6984126984126984,
-      "brier": 0.21536330577255602,
-      "logLoss": 0.6235004920801833
+      "games": 64,
+      "accuracy": 0.6875,
+      "brier": 0.22021972029077297,
+      "logLoss": 0.6339514399909602
     },
     "candidateBlend": {
-      "games": 63,
-      "accuracy": 0.6984126984126984,
-      "brier": 0.21569342513819265,
-      "logLoss": 0.6248555106646931
+      "games": 64,
+      "accuracy": 0.6875,
+      "brier": 0.22060728053508444,
+      "logLoss": 0.6354429031492872
     },
     "market": {
-      "games": 63,
-      "accuracy": 0.6984126984126984,
-      "brier": 0.21592243994755464,
-      "logLoss": 0.6253071232652774
+      "games": 64,
+      "accuracy": 0.6875,
+      "brier": 0.2210145791143296,
+      "logLoss": 0.6363511309397463
     }
   },
   "comparisons": {
     "candidate_vs_baseline": {
-      "games": 63,
+      "games": 64,
       "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": 0.006481523861168421,
+        "difference": 0.007326938572047463,
         "ci95": [
-          -0.004556566773280927,
-          0.01373895135819284
+          -0.0029730994605199255,
+          0.014274712624246805
         ]
       },
       "logLoss": {
-        "difference": 0.015260173562974022,
+        "difference": 0.01693627286920285,
         "ci95": [
-          -0.008989063712562206,
-          0.03048740193146424
+          -0.0058529916395438225,
+          0.03135936072294619
         ]
       },
       "status": "no confirmed improvement"
     },
     "candidate_vs_market": {
-      "games": 63,
+      "games": 64,
       "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": 0.0059354619762603655,
+        "difference": 0.0025806549500340756,
         "ci95": [
-          -0.019170068162856543,
-          0.023245586046030147
+          -0.022327986800469306,
+          0.017904612748198167
         ]
       },
       "logLoss": {
-        "difference": 0.008021055707068432,
+        "difference": 0.0005285634588977758,
         "ci95": [
-          -0.043033461078907695,
-          0.04681592771596722
+          -0.05048993528066283,
+          0.03442800160382537
         ]
       },
       "status": "no confirmed improvement"
     },
     "candidateBlend_vs_baselineBlend": {
-      "games": 63,
+      "games": 64,
       "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": 0.00033011936563658956,
+        "difference": 0.00038756024431147395,
         "ci95": [
-          -0.0005150246237555334,
-          0.0012004589703659408
+          -0.0004284560298398673,
+          0.0012579188137992216
         ]
       },
       "logLoss": {
-        "difference": 0.0013550185845098825,
+        "difference": 0.0014914631583270708,
         "ci95": [
-          -0.0009227627074336314,
-          0.003090010373595112
+          -0.000683705312187476,
+          0.0031930558616778764
         ]
       },
       "status": "no confirmed improvement"
     },
     "candidateBlend_vs_market": {
-      "games": 63,
+      "games": 64,
       "weekBlocks": 10,
       "repeats": 10000,
       "brier": {
-        "difference": -0.00022901480936207808,
+        "difference": -0.0004072985792451555,
         "ci95": [
-          -0.001157085342736167,
-          0.00034819689835392066
+          -0.0013267426290082098,
+          0.0
         ]
       },
       "logLoss": {
-        "difference": -0.0004516126005840034,
+        "difference": -0.0009082277904590504,
         "ci95": [
-          -0.0024043305025636904,
-          0.0008261359518378685
+          -0.002874265657431405,
+          0.0
         ]
       },
       "status": "no confirmed improvement"
@@ -182,7 +182,8 @@
     "2026_15_DET_MIN",
     "2026_16_HOU_PHI",
     "2026_16_BUF_DEN",
-    "2026_16_LA_SEA"
+    "2026_16_LA_SEA",
+    "2026_16_WAS_MIN"
   ],
-  "generatedAt": "2026-12-26T06:06:13.588922+00:00"
+  "generatedAt": "2026-12-27T18:14:38.633161+00:00"
 }
