@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "generatedAt": "2026-12-27T18:31:06.070766Z",
+  "generatedAt": "2026-12-27T22:41:07.061854Z",
   "firstGame": "2026-12-24",
   "model": {
     "trainingSeasons": [
@@ -86,7 +86,7 @@
         "submittedPick": "HOU",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -153,7 +153,7 @@
         "submittedPick": "CHI",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -220,7 +220,7 @@
         "submittedPick": "BUF",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -287,7 +287,7 @@
         "submittedPick": "SEA",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -354,7 +354,7 @@
         "submittedPick": "CIN",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -415,7 +415,7 @@
         "submittedPick": "MIN",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -476,7 +476,7 @@
         "submittedPick": "NO",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -543,7 +543,7 @@
         "submittedPick": "CAR",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -610,7 +610,7 @@
         "submittedPick": "BAL",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -677,7 +677,7 @@
         "submittedPick": "LAC",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -744,7 +744,7 @@
         "submittedPick": "NE",
         "pickResult": "loss",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -806,7 +806,7 @@
         "submittedPick": "TB",
         "pickResult": "win",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -860,14 +860,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "2:01 - 1st",
+        "detail": "13:31 - 3rd",
         "awayScore": 0,
-        "homeScore": 3,
+        "homeScore": 13,
         "winner": null,
         "submittedPick": "LV",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -927,14 +927,14 @@
       },
       "result": {
         "status": "in_progress",
-        "detail": "8:13 - 1st",
-        "awayScore": 3,
-        "homeScore": 0,
+        "detail": "Halftime",
+        "awayScore": 6,
+        "homeScore": 6,
         "winner": null,
         "submittedPick": "SF",
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -945,44 +945,44 @@
       "gametime": "20:20",
       "stadium": "AT&T Stadium",
       "roof": null,
-      "statisticalHomeProbability": 0.518,
-      "marketHomeProbability": 0.3754,
+      "statisticalHomeProbability": 0.5195,
+      "marketHomeProbability": 0.384,
       "spreadLine": -3.0,
       "homeQb": "Dak Prescott",
       "awayQb": "Trevor Lawrence",
       "weather": {
         "summary": "49\u00b0F \u00b7 wind 4 mph",
-        "temperatureF": 48.9,
+        "temperatureF": 49.3,
         "precipitationPct": 0,
-        "windMph": 3.8,
-        "gustMph": 6.3
+        "windMph": 4.5,
+        "gustMph": 4.5
       },
       "news": [
         {
-          "title": "Jaguars Friday: Hunter Questionable for Sunday - Jacksonville Jaguars",
+          "title": "O-Zone: Working Title - Jacksonville Jaguars",
           "source": "Jacksonville Jaguars",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tcTktR3RObGUxa3FQcTRBOVVmMlowQ2dyaUhSMmR5MUpqYzZBd2NvcTRYMkpRWENoYXhHQ3I0OGRqTlRTdHZnenNYcEt3bWV0LXpSNUV1MGZia2tsRUJiLWpxU1c5SWEtRnpNTXdTRXp6eTFzX0Jwd2RBZEVHZmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZ3pRQjhJTEd3UkVrMEY0a2pQbmhUWk1GdE5UTHo1Y3FyWGRqd2REdU0zWUhNNmdlLVZhRmZKNkMwS2xpQjJUSHJVWGZ6em95c01oS1JsbVRXYmxUQXc?oc=5"
         },
         {
-          "title": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football' - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMlZhQUVrZnFKbHhaSUthSlBZZUVJbDBndURXSVR0SWhlTWRjM3MwUV9ndFJzYlFrUzJEdmRQNlhrWk9NS01jOWhUc3FTTDhGTVo0ZkdEOU15ejM4cU1yZWt5SkhxSnFDNDlsRkRBdkw0c25UVkZPNC1OQk1FajlwWEtORXBvZlZsLWJIZEpPYjdoLUhhMHBFQWNiVVpBeEVrYkJEd0g5TzROazN6YjBfd2p3?oc=5"
+          "title": "Jaguars vs. Cowboys: How to watch, inactives, injury updates, top storylines - Black and Teal",
+          "source": "Black and Teal",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2NkLW5zTkQ5VzJPaExjSlBIMmlyUXVEdXR5djNkS0ZEdVAtWkEwQ09qX1hnSzdSVVQxN1RTZDl3NllJbE51ZHc0RVU2dHBzdW5kdHkwM1pZZWFiWDF1RmNZb1FtZ3BYT2tMQWF6eWtIeXBQRmJ0SE00N0JaTUdfY21HYlBHN0VOaTZFclI2Wk5oZ1RrR3NScjlOSGozd0o4bS1YZUZKUGRaVnlBLTg5VHdIamhJczVlT3c?oc=5"
         }
       ],
       "flags": [],
       "pick": "JAX",
-      "homeWinProbability": 0.3826,
-      "winProbability": 0.6174,
+      "homeWinProbability": 0.3908,
+      "winProbability": 0.6092,
       "confidence": "low",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-27T18:31:06.070766Z",
-      "marketUpdatedAt": "2026-12-27T18:29:16Z",
+      "marketCapturedAt": "2026-12-27T22:41:07.061854Z",
+      "marketUpdatedAt": "2026-12-27T22:39:09Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.8,
-      "generatedAt": "2026-12-27T18:31:06.070766Z",
-      "crowdHomeShare": 0.12,
-      "crowdEntries": 536043,
-      "contrarianValue": 0.2554,
+      "marketAgeMinutes": 2.0,
+      "generatedAt": "2026-12-27T22:41:07.061854Z",
+      "crowdHomeShare": 0.1213,
+      "crowdEntries": 538272,
+      "contrarianValue": 0.2627,
       "poolPick": "JAX",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -1001,7 +1001,7 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     },
     {
@@ -1013,7 +1013,7 @@
       "stadium": "Ford Field",
       "roof": "dome",
       "statisticalHomeProbability": 0.7402,
-      "marketHomeProbability": 0.7081,
+      "marketHomeProbability": 0.7089,
       "spreadLine": 6.0,
       "homeQb": "Jared Goff",
       "awayQb": "J.J. McCarthy",
@@ -1025,25 +1025,25 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFU0RWWHpnc0lPRmVVT3QyOGhHbC12SHJTYXlOc1Vkczk2c1FESThjeHdUNHMxcTd6Q3Q4cXBMdnBxQVpDMHluSVNpcGhaUWFzYjdhR2E1QmFWejViZ0dsM3c5T1BJVE5UQlNUSE9paERQY3l0YkZESXgtOGVvQQ?oc=5"
         },
         {
-          "title": "Giants-Lions final injury report: Colton Hood\u2019s time is now at cornerback - Big Blue View",
-          "source": "Big Blue View",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU3VZM2pMUlNZa0xhYjVUNW1wcExaUUdVcVNiR2F6U2ZJOHVmMmxVNXIzTWZjOG1rNFRjcUJkLTdvbVVwWUEyNUliRUJTSFowQkJfcmx4b0U5X2RrRmFmQ19Mb185a1FvRUFqN0xIeTF1eDlBcThNbzBqWm1vd1EwUFJnckhJeUoxeU9vaV82WlZIZDlQVlBmZmdELVZXalhDN21tUE9ZTS0tNmpSTDY4QjVtb0ljZ2JvLU1XT0NPX2M2M2ZPUEROYWNaVGlIRjFpQTJKYlp3RGtJX21JckE?oc=5"
+          "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
+          "source": "FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5"
         }
       ],
       "flags": [],
       "pick": "DET",
-      "homeWinProbability": 0.7097,
-      "winProbability": 0.7097,
+      "homeWinProbability": 0.7104,
+      "winProbability": 0.7104,
       "confidence": "medium",
       "marketSource": "The Odds API",
-      "marketCapturedAt": "2026-12-27T18:31:06.070766Z",
-      "marketUpdatedAt": "2026-12-27T18:29:16Z",
+      "marketCapturedAt": "2026-12-27T22:41:07.061854Z",
+      "marketUpdatedAt": "2026-12-27T22:39:09Z",
       "marketBookCount": 9,
-      "marketAgeMinutes": 1.8,
-      "generatedAt": "2026-12-27T18:31:06.070766Z",
-      "crowdHomeShare": 0.9305,
-      "crowdEntries": 535180,
-      "contrarianValue": -0.2224,
+      "marketAgeMinutes": 2.0,
+      "generatedAt": "2026-12-27T22:41:07.061854Z",
+      "crowdHomeShare": 0.9299,
+      "crowdEntries": 537351,
+      "contrarianValue": -0.221,
       "poolPick": "DET",
       "poolPickReason": "accuracy: higher win probability",
       "entryCheck": {
@@ -1062,13 +1062,13 @@
         "submittedPick": null,
         "pickResult": "pending",
         "source": "ESPN",
-        "checkedAt": "2026-12-27T21:34:35.772169Z"
+        "checkedAt": "2026-12-27T22:41:08.245502Z"
       }
     }
   ],
   "pool": {
     "status": "available",
-    "checkedAt": "2026-12-27T21:34:35.772169Z",
+    "checkedAt": "2026-12-27T22:41:08.245502Z",
     "name": "Bib\u2019s Sports Ball Pick \u2018Em",
     "url": "https://fantasy.espn.com/games/nfl-pickem-2026/group?id=555708b1-1298-4792-9a60-81112ad03ffe",
     "entryName": "Troy's 1st Entry",
@@ -1083,11 +1083,11 @@
     "droppedWeeks": [
       13
     ],
-    "remainingGames": 36,
+    "remainingGames": 34,
     "strategy": "accuracy",
     "strategyReason": "Choose the higher win probability to maximize expected correct picks.",
     "pickCheck": {
-      "checkedAt": "2026-12-27T21:34:35.772169Z",
+      "checkedAt": "2026-12-27T22:41:08.245502Z",
       "source": "ESPN public feed",
       "visibilityNote": "ESPN can hide open picks. Unavailable does not mean missing.",
       "counts": {
@@ -1098,5 +1098,5 @@
       }
     }
   },
-  "resultsUpdatedAt": "2026-12-27T21:34:35.772169Z"
+  "resultsUpdatedAt": "2026-12-27T22:41:08.245502Z"
 }
