@@ -251,14 +251,14 @@
       "homeTeam": "DET",
       "espnEventId": "401873155",
       "lockAt": "2026-12-29T01:15:00Z",
-      "entries": 540931,
-      "homeShare": 0.9263547476480365,
-      "awayShare": 0.07364525235196356,
+      "entries": 541012,
+      "homeShare": 0.9262604156654566,
+      "awayShare": 0.07373958433454342,
       "espnSpread": -5.5,
-      "espnHomeMoneyline": "-323",
+      "espnHomeMoneyline": "-322",
       "espnAwayMoneyline": "261",
       "homeWin": null,
-      "capturedAt": "2026-12-28T23:02:48.392280Z"
+      "capturedAt": "2026-12-28T23:24:47.117679Z"
     }
   ]
 }
